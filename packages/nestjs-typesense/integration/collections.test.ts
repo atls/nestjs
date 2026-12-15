@@ -19,6 +19,7 @@ import { Errors }                       from 'typesense'
 import { TypesenseCollections }         from '../src/index.js'
 import { TypesenseModule }              from '../src/index.js'
 import { TypesenseSchemaMismatchError } from '../src/index.js'
+import { typesenseImage }               from '../../../tests/containers/typesense.js'
 
 const projects: CollectionCreateSchema = {
   name: 'projects',
@@ -60,7 +61,7 @@ it(
   { timeout: 180000 },
   async (t) => {
     const apiKey = randomUUID()
-    const server = await new GenericContainer('typesense/typesense:30.2')
+    const server = await new GenericContainer(await typesenseImage())
       .withEnvironment({ TYPESENSE_API_KEY: apiKey, TYPESENSE_DATA_DIR: '/tmp' })
       .withExposedPorts(8108)
       .withWaitStrategy(Wait.forHttp('/health', 8108).forStatusCode(200))

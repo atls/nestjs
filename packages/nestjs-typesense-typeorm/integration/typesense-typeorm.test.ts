@@ -18,6 +18,7 @@ import { TypesenseModule }                   from '@atls/nestjs-typesense'
 
 import { TypesenseTypeOrmIntegrationModule } from './src/index.js'
 import { TestEntity }                        from './src/test.entity.js'
+import { typesenseImage }                    from '../../../tests/containers/typesense.js'
 import { schemaFor }                         from '../src/index.js'
 
 const searchCompanyByEmployees = async (
@@ -37,7 +38,7 @@ describe('typesense-typeorm', { timeout: 120000 }, () => {
   let app: TestingModule | undefined
 
   before(async () => {
-    typesense = await new GenericContainer('typesense/typesense:30.2')
+    typesense = await new GenericContainer(await typesenseImage())
       .withWaitStrategy(Wait.forHttp('/health', 8108).forStatusCode(200))
       .withEnvironment({
         TYPESENSE_DATA_DIR: '/tmp',
