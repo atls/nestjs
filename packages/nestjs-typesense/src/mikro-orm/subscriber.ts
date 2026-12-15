@@ -42,7 +42,9 @@ export class TypesenseSubscriber<Entity extends object> implements EventSubscrib
   async afterDelete(args: EventArgs<Entity>): Promise<void> {
     const id = this.mapping.id(args.entity)
     await this.schedule(args, id, async () => {
-      await this.client.collections(this.mapping.collection).documents(id).delete()
+      await this.client.collections(this.mapping.collection).documents(id).delete({
+        ignore_not_found: true,
+      })
     })
   }
 

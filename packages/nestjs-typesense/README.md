@@ -190,6 +190,7 @@ these events require separate indexing.
 
 Within a SQL transaction the last operation for each id runs after the outer commit.
 Rollback discards pending writes. Without a transaction, writes run during the entity
-event. An indexing failure propagates to the caller even when the database has already
-committed. The pending writes live in memory. Reconcile from the database after failures
-or use an application outbox when durable delivery is required.
+event. The subscriber treats deletion of an absent document as success. A missing
+collection and other indexing failures still reach the caller even after the database
+has committed. The pending writes live in memory. Reconcile from the database after
+failures or use an application outbox when durable delivery is required.
