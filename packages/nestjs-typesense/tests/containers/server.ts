@@ -10,10 +10,25 @@ import { Wait }                      from 'testcontainers'
 const image = 'typesense/typesense:30.2'
 const docker = promisify(execFile)
 
+async function pullImage(): Promise<void> {
+  const args = ['pull', '--quiet', image]
+  try {
+    await docker('docker', args)
+  } catch (error) {
+    if (
+      !(error instanceof Error) ||
+      !/failed to extract layer .*no such file or directory/.test(error.message)
+    ) {
+      throw error
+    }
+    await docker('docker', args)
+  }
+}
+
 export async function startServer() {
   const { stdout } = await docker('docker', ['image', 'ls', '--quiet', image])
   if (!stdout.trim()) {
-    await docker('docker', ['pull', '--quiet', image])
+    await pullImage()
   }
   await docker('docker', ['image', 'inspect', '--format', '{{.Id}}', image])
   const apiKey = randomUUID()
