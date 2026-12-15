@@ -155,20 +155,15 @@ Search returns the SDK response. Numeric `text_match` can exceed JavaScript's sa
 range. Keep `text_match_info.score` as a string when available. Converting a rounded
 number back into a string cannot recover precision.
 
-## Migration from 0.0.18
+## Optional TypeORM adapter
 
-- Upgrade Nest and the SDK together. Move connection options under `client` and explicitly
-  supply nodes and the API key. Remove reliance on environment fallbacks and implicit global DI.
-- Replace provider discovery, metadata registry, creator and internal provider tokens with
-  `collections` and the injected `TypesenseCollections`. Choose `ensure` explicitly when
-  you need the old create-on-start behavior. Failures now stop initialization.
-- For TypeORM, upgrade the companion package together with the base. Import `Schema`,
-  `Field` and `schemaFor` from `@atls/nestjs-typesense-typeorm`. Register the entities
-  with the default DataSource. Pass `collections: [schemaFor(Item)]` and `global: true`
-  to the base registration and import `TypesenseTypeOrmModule.register()` alongside it.
-  Decorated entities no longer need to be Nest providers.
-- The adapter indexes decorated properties under their declared field names, plus the
-  string form of the entity's `id`. Mark every property that should be indexed. Use
-  `repository.save` with an id for updates. Partial update events without an id are skipped.
-  Inserts and updates now await the SDK. There is no distributed transaction, automatic
-  delete synchronization or outbox.
+Import `Schema`, `Field` and `schemaFor` from `@atls/nestjs-typesense-typeorm`.
+Register decorated entities with the default DataSource. Pass
+`collections: [schemaFor(Item)]` and `global: true` to the base registration and
+import `TypesenseTypeOrmModule.register()` alongside it.
+
+The adapter indexes properties marked with `@Field` under their declared field names,
+plus the string form of the entity's `id`. Inserts and updates await the SDK.
+Use `repository.save` with an id for updates. Partial update events without an id
+are skipped. The adapter does not provide a distributed transaction, automatic delete
+synchronization or an outbox.
