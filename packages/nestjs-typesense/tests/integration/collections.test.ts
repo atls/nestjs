@@ -1,8 +1,7 @@
 import type { TestingModule }           from '@nestjs/testing'
 import type { CollectionCreateSchema }  from 'typesense'
-import type { ConfigurationOptions }    from 'typesense'
 
-import type { TypesenseModuleOptions }  from '../src/index.js'
+import type { TypesenseModuleOptions }  from '../../src/index.js'
 
 import assert                           from 'node:assert/strict'
 import { execFile }                     from 'node:child_process'
@@ -11,15 +10,13 @@ import { it }                           from 'node:test'
 import { promisify }                    from 'node:util'
 
 import { Test }                         from '@nestjs/testing'
-import { GenericContainer }             from 'testcontainers'
-import { Wait }                         from 'testcontainers'
 import { Client }                       from 'typesense'
 import { Errors }                       from 'typesense'
 
-import { TypesenseCollections }         from '../src/index.js'
-import { TypesenseModule }              from '../src/index.js'
-import { TypesenseSchemaMismatchError } from '../src/index.js'
-import { typesenseImage }               from '../../../tests/containers/typesense.js'
+import { TypesenseCollections }         from '../../src/index.js'
+import { TypesenseModule }              from '../../src/index.js'
+import { TypesenseSchemaMismatchError } from '../../src/index.js'
+import { startServer }                  from '../containers/server.js'
 
 const projects: CollectionCreateSchema = {
   name: 'projects',
@@ -60,21 +57,9 @@ it(
   'prepares, verifies and uses two persistent collections across Nest and server restarts',
   { timeout: 180000 },
   async (t) => {
-    const apiKey = randomUUID()
-    const server = await new GenericContainer(await typesenseImage())
-      .withEnvironment({ TYPESENSE_API_KEY: apiKey, TYPESENSE_DATA_DIR: '/tmp' })
-      .withExposedPorts(8108)
-      .withWaitStrategy(Wait.forHttp('/health', 8108).forStatusCode(200))
-      .start()
+    const { server, connection } = await startServer()
     t.after(async () => {
       await server.stop()
-    })
-    const connection = (): ConfigurationOptions => ({
-      apiKey,
-      nodes: [{ host: server.getHost(), port: server.getMappedPort(8108), protocol: 'http' }],
-      numRetries: 0,
-      connectionTimeoutSeconds: 1,
-      logLevel: 'silent',
     })
     const client = connection()
     const options = { client, collections }

@@ -1,13 +1,12 @@
 # @atls/nestjs-typesense
 
-Register the official Typesense client in Nest and check explicit collection schemas at startup.
-The module works without an ORM. Applications own the schemas, document mapping, access policy
-and delivery guarantees.
+Register the official Typesense client in Nest and check collection schemas at startup.
+The base module works without an ORM. Applications choose which documents to index and
+which permissions to grant.
 
 ## Installation
 
-Use Node 24, Nest 12.7 or later in the 12.x line and the Typesense JS 3.3 SDK.
-The integration suite runs against Typesense Server 30.2.
+The tests use Node 24, NestJS 12.7.0, Typesense JS 3.3.0 and Typesense Server 30.2.
 
 ```sh
 npm install @atls/nestjs-typesense @nestjs/common@12 @nestjs/core@12 typesense@3.3.0 @babel/runtime@7 reflect-metadata@0.2.2 rxjs@7.8.2
@@ -15,9 +14,11 @@ npm install @atls/nestjs-typesense @nestjs/common@12 @nestjs/core@12 typesense@3
 
 ## Register a client
 
+Supply the nodes and API key through your application's configuration. Client options
+pass through to the SDK, including zero retries. The application owns any shared HTTP agents.
+
 ```ts
 import type { CollectionCreateSchema } from 'typesense'
-import type { ConfigurationOptions }   from 'typesense'
 
 import { Injectable }                  from '@nestjs/common'
 import { Module }                      from '@nestjs/common'
@@ -26,20 +27,18 @@ import { Client }                      from 'typesense'
 import { TypesenseCollections }        from '@atls/nestjs-typesense'
 import { TypesenseModule }             from '@atls/nestjs-typesense'
 
+const apiKey = process.env.TYPESENSE_API_KEY
+const url = process.env.TYPESENSE_URL
+if (!apiKey || !url) throw new Error('Missing Typesense configuration')
+
 const items: CollectionCreateSchema = {
   name: 'items',
-  fields: [
-    { name: 'title', type: 'string' },
-    { name: 'tags', type: 'string[]', facet: true },
-  ],
+  fields: [{ name: 'title', type: 'string' }],
 }
-
-function connection(): ConfigurationOptions {
-  const apiKey = process.env.TYPESENSE_API_KEY
-  const url = process.env.TYPESENSE_URL
-  if (!apiKey || !url) throw new Error('Missing Typesense configuration')
-  return { apiKey, nodes: [{ url }], numRetries: 0 }
-}
+const search = TypesenseModule.register({
+  client: { apiKey, nodes: [{ url }], numRetries: 0 },
+  collections: [items],
+})
 
 @Injectable()
 class Catalog {
@@ -69,18 +68,11 @@ class Catalog {
   }
 }
 
-@Module({
-  imports: [TypesenseModule.register({ client: connection(), collections: [items] })],
-  providers: [Catalog],
-})
+@Module({ imports: [search], providers: [Catalog] })
 export class CatalogModule {}
 ```
 
-The application supplies the API key and nodes. Other client settings pass to the SDK,
-including zero retries and caller-owned HTTP agents. The module adds no retry timer and
-does not destroy shared agents. Close your Nest context and any agents you own.
-
-For async configuration use the same schema with Nest's factory injection.
+For asynchronous configuration, inject the application's settings provider.
 
 ```ts
 TypesenseModule.registerAsync({
@@ -94,76 +86,110 @@ TypesenseModule.registerAsync({
 })
 ```
 
-`useExisting` and `useClass` accept a `TypesenseOptionsFactory` with
-`createTypesenseOptions()`. Set `global: true` on the registration itself only when
-the client and collection service must be visible across modules.
+The useExisting and useClass strategies accept a TypesenseOptionsFactory implementing
+createTypesenseOptions(). Set global to true on the registration itself if every module
+needs access to the client and collection service.
 
 ## Collection lifecycle
 
 Supply at least one named schema. Choose one startup mode per registration.
 
-| Mode               | On Nest initialization                                                               | Key permissions                            |
-| ------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------ |
-| `verify` (default) | Read and compare every configured schema. Fail if one is missing.                    | `collections:get` for those names          |
-| `ensure`           | Read first. Create on 404 only. On a create conflict, read the winner and verify it. | `collections:get` and `collections:create` |
-| `off`              | Validate local configuration only. No startup request.                               | Determined by subsequent operations        |
+| Mode             | On Nest initialization                                                               | Key permissions                        |
+| ---------------- | ------------------------------------------------------------------------------------ | -------------------------------------- |
+| verify (default) | Read and compare every configured schema. Fail if one is missing.                    | collections:get                        |
+| ensure           | Read first. Create on 404 only. On a create conflict, read the winner and verify it. | collections:get and collections:create |
+| off              | Validate configuration locally and skip startup requests.                            | Determined by subsequent operations    |
 
-For a one-time preparation job, bootstrap a context with `mode: 'off'` and the preparation
-key. Call `await app.get(TypesenseCollections).ensure()` inside a try/finally that closes
-the context. Start replicas with `verify` and a restricted key. The check never alters
-or drops a collection. Preparation is not transactional across collections. After correcting
-a failure, it is safe to run it again.
+For a one-time preparation job, bootstrap a context in off mode with the preparation key.
+Then start replicas in verify mode with a restricted key.
 
-Use explicit fields. Omit the reserved document `id`. Dynamic fields, automatic type
-inference and embedding definitions are outside this verifier. It compares fields by
-name, including their types and specified attributes. It normalizes omitted facet, optional,
-infix, range index and stemming flags to false, index and store to true, and locale to the
-empty string. It also checks default sorting field, nested fields, token separators and
-indexed symbols. Other supplied settings are compared literally. Omit server-generated
-properties such as counts. Extra optional fields are allowed. Extra required fields
-would reject writes, so they fail verification.
+```ts
+try {
+  await app.get(TypesenseCollections).ensure()
+} finally {
+  await app.close()
+}
+```
 
-`TypesenseConfigurationError` reports invalid registration. A
-`TypesenseSchemaMismatchError` exposes the collection name and differing property paths
-in `differences`. Migrate incompatible schemas separately before rolling out replicas.
-SDK request failures, including authorization errors, propagate to the caller.
+Verification never alters or drops a collection. Preparation is not transactional across
+collections. After correcting a failure, run it again.
+
+Use explicit fields and omit the reserved document id. The verifier excludes dynamic fields,
+automatic type inference and embedding definitions. It compares fields by name, including
+their types and specified attributes. Omitted facet, optional, infix, range index and stemming
+flags default to false, index and store to true, and locale to the empty string. The verifier
+also checks the default sorting field, nested fields, token separators and indexed symbols.
+Other supplied settings are compared literally. Omit server-generated properties such as
+counts. Extra optional fields are allowed. Extra required fields fail verification because
+they could prevent writes.
+
+TypesenseConfigurationError reports invalid registration. TypesenseSchemaMismatchError
+exposes the collection name and differing property paths. SDK request failures, including
+authorization errors, propagate to the caller.
 
 ## Readiness and document operations
 
-`client.health.retrieve()` checks server availability. `await collections.verify()`
-checks the configured schemas. `await collections.ready(probe)` repeats verification
-and awaits your optional probe. Throw or reject on failure. Choose a safe operation that
-uses the permissions the application needs. A successful search says nothing about write
-or delete permission. With a search-only key and no schema read permission, use `off`
-and an application search probe directly. No readiness result is cached by the module.
+The server health endpoint reports availability. The collection service checks schema
+access on each call to verify(). Calling ready() repeats that check and awaits an optional
+application probe. A successful search only confirms read access. With a search-only key
+and no schema read permission, use off mode and run an application search probe directly.
 
 ```ts
 const documents = client.collections('items').documents()
-await documents.upsert({ id: 'a', title: 'Print', tags: ['design'] })
+await documents.upsert({ id: 'a', title: 'Print' })
 await documents.import(batch, { action: 'upsert', throwOnFail: true })
 await client.collections('items').documents('a').delete()
 ```
 
 Await each operation before acknowledging a message. For an array, a partial import
-rejects with `Errors.ImportError` from `typesense`. Inspect `importResults` in input
-order. Some writes may already have succeeded. Avoid logging documents or credentials.
-With `throwOnFail: false` inspect every result yourself. A raw JSONL input returns raw
-JSONL and requires per-line checks. A repeated delete may reject with
-`Errors.ObjectNotFound`. Decide at the application boundary whether absence is acceptable.
+rejects with Errors.ImportError. Inspect importResults in input order. Some writes may
+already have succeeded. Avoid logging documents or credentials. When throwOnFail is false,
+check each result yourself. A raw JSONL input returns raw JSONL and requires per-line
+checks. A repeated delete may reject with Errors.ObjectNotFound. The application decides
+whether absence is acceptable.
 
-Search returns the SDK response. Numeric `text_match` can exceed JavaScript's safe integer
-range. Keep `text_match_info.score` as a string when available. Converting a rounded
-number back into a string cannot recover precision.
+Numeric text_match can exceed JavaScript's safe integer range. Keep text_match_info.score
+as a string when available. Converting a rounded number back to a string cannot recover
+precision.
 
-## Optional TypeORM adapter
+## Optional MikroORM subscriber
 
-Import `Schema`, `Field` and `schemaFor` from `@atls/nestjs-typesense-typeorm`.
-Register decorated entities with the default DataSource. Pass
-`collections: [schemaFor(Item)]` and `global: true` to the base registration and
-import `TypesenseTypeOrmModule.register()` alongside it.
+Import the subscriber separately when you use MikroORM. This example uses the search
+registration above with an application entity named Item and its MikroORM schema.
+The tested versions are MikroORM 7.2.14 and @mikro-orm/nestjs 7.1.0.
 
-The adapter indexes properties marked with `@Field` under their declared field names,
-plus the string form of the entity's `id`. Inserts and updates await the SDK.
-Use `repository.save` with an id for updates. Partial update events without an id
-are skipped. The adapter does not provide a distributed transaction, automatic delete
-synchronization or an outbox.
+```ts
+import { MikroOrmModule }      from '@mikro-orm/nestjs'
+import { SqlJsDriver }         from '@mikro-orm/sql-js'
+
+import { TypesenseSubscriber } from '@atls/nestjs-typesense/mikro-orm'
+
+MikroOrmModule.forRootAsync({
+  imports: [search],
+  inject: [Client],
+  useFactory: (client: Client) => ({
+    driver: SqlJsDriver,
+    dbName: ':memory:',
+    entities: [itemSchema],
+    subscribers: [
+      new TypesenseSubscriber(client, {
+        entity: Item,
+        collection: items.name,
+        id: (item) => String(item.id),
+        document: (item) => ({ title: item.name }),
+      }),
+    ],
+  }),
+})
+```
+
+Register one subscriber per entity mapping. Return a stable, nonempty string id and a
+complete document containing only the fields you intend to expose. The subscriber uses
+MikroORM create, update and delete events. Native SQL and bulk operations that bypass
+these events require separate indexing.
+
+Within a SQL transaction the last operation for each id runs after the outer commit.
+Rollback discards pending writes. Without a transaction, writes run during the entity
+event. An indexing failure propagates to the caller even when the database has already
+committed. The pending writes live in memory. Reconcile from the database after failures
+or use an application outbox when durable delivery is required.

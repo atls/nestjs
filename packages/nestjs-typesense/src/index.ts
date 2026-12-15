@@ -1,9 +1,9 @@
-export { TypesenseModule }              from './module.js'
+export { TypesenseModule }              from './module/registration.js'
 export type {
   TypesenseModuleOptions,
   TypesenseModuleAsyncOptions,
   TypesenseOptionsFactory,
-} from './config.js'
+} from './module/config.js'
 export { TypesenseCollections }         from './collections/service.js'
-export { TypesenseConfigurationError }  from './errors/configuration.js'
-export { TypesenseSchemaMismatchError } from './errors/schema-mismatch.js'
+export { TypesenseConfigurationError }  from './module/configuration-error.js'
+export { TypesenseSchemaMismatchError } from './collections/schema-mismatch.js'

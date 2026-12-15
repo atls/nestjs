@@ -4,8 +4,8 @@ import type { CollectionSchema }        from 'typesense'
 
 import { isDeepStrictEqual }            from 'node:util'
 
-import { TypesenseConfigurationError }  from '../errors/configuration.js'
-import { TypesenseSchemaMismatchError } from '../errors/schema-mismatch.js'
+import { TypesenseConfigurationError }  from '../module/configuration-error.js'
+import { TypesenseSchemaMismatchError } from './schema-mismatch.js'
 
 const fieldDefaults = {
   facet: false,

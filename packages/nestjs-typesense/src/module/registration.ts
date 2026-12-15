@@ -4,11 +4,11 @@ import { Module }                      from '@nestjs/common'
 import { Errors }                      from 'typesense'
 import { Client }                      from 'typesense'
 
-import { TypesenseCollections }        from './collections/service.js'
+import { TypesenseCollections }        from '../collections/service.js'
 import { ConfigurableModuleClass }     from './config.js'
 import { MODULE_OPTIONS_TOKEN }        from './config.js'
-import { TypesenseConfigurationError } from './errors/configuration.js'
-import { validateSchemas }             from './collections/schema.js'
+import { TypesenseConfigurationError } from './configuration-error.js'
+import { validateSchemas }             from '../collections/schema.js'
 
 function createClient(options?: Partial<TypesenseModuleOptions>): Client {
   if (

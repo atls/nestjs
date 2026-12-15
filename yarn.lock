@@ -933,42 +933,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@atls/nestjs-typesense-typeorm@workspace:packages/nestjs-typesense-typeorm":
-  version: 0.0.0-use.local
-  resolution: "@atls/nestjs-typesense-typeorm@workspace:packages/nestjs-typesense-typeorm"
-  dependencies:
-    "@atls/nestjs-typesense": "workspace:*"
-    "@babel/runtime": "npm:7.29.20"
-    "@nestjs/common": "npm:12.7.0"
-    "@nestjs/core": "npm:12.7.0"
-    "@nestjs/platform-express": "npm:12.7.0"
-    "@nestjs/testing": "npm:12.7.0"
-    "@nestjs/typeorm": "npm:12.0.3"
-    "@types/node": "npm:24.19.5"
-    "@types/sql.js": "npm:1.16.1"
-    decamelize: "npm:7.0.0"
-    reflect-metadata: "npm:0.2.2"
-    rxjs: "npm:7.8.2"
-    sql.js: "npm:1.17.0"
-    testcontainers: "npm:12.2.3"
-    typeorm: "npm:0.3.31"
-    typesense: "npm:3.3.0"
-  peerDependencies:
-    "@atls/nestjs-typesense": "workspace:*"
-    "@nestjs/common": ^12.7.0
-    "@nestjs/core": ^12.7.0
-    reflect-metadata: ^0.2.2
-    rxjs: ^7.8.2
-    typeorm: ^0.3.31
-    typesense: ^3.3.0
-  languageName: unknown
-  linkType: soft
-
-"@atls/nestjs-typesense@workspace:*, @atls/nestjs-typesense@workspace:packages/nestjs-typesense":
+"@atls/nestjs-typesense@workspace:packages/nestjs-typesense":
   version: 0.0.0-use.local
   resolution: "@atls/nestjs-typesense@workspace:packages/nestjs-typesense"
   dependencies:
     "@babel/runtime": "npm:7.29.20"
+    "@mikro-orm/core": "npm:7.2.14"
+    "@mikro-orm/sql-js": "npm:7.2.14"
     "@nestjs/common": "npm:12.7.0"
     "@nestjs/core": "npm:12.7.0"
     "@nestjs/platform-express": "npm:12.7.0"
@@ -979,11 +950,15 @@ __metadata:
     testcontainers: "npm:12.2.3"
     typesense: "npm:3.3.0"
   peerDependencies:
+    "@mikro-orm/core": ^7.2.14
     "@nestjs/common": ^12.7.0
     "@nestjs/core": ^12.7.0
     reflect-metadata: ^0.2.2
     rxjs: ^7.8.2
     typesense: ^3.3.0
+  peerDependenciesMeta:
+    "@mikro-orm/core":
+      optional: true
   languageName: unknown
   linkType: soft
 
@@ -3535,6 +3510,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@mikro-orm/core@npm:7.2.14":
+  version: 7.2.14
+  resolution: "@mikro-orm/core@npm:7.2.14"
+  peerDependencies:
+    dataloader: 2.2.3
+  peerDependenciesMeta:
+    dataloader:
+      optional: true
+  checksum: 10c0/b1250484f391abf8fc93b2695cd21bf22f3db1c086ade9da1a1105c78ec34ee0939e995602ceac386baac473efa184e5cd5385a589940e2c9714c022a669ca64
+  languageName: node
+  linkType: hard
+
 "@mikro-orm/core@npm:7.2.5":
   version: 7.2.5
   resolution: "@mikro-orm/core@npm:7.2.5"
@@ -3597,6 +3584,30 @@ __metadata:
   peerDependencies:
     "@mikro-orm/core": 7.2.5
   checksum: 10c0/b4e9beb586bf09281ca4c569eb0747bcbb451f81da8a2977aefb29dc8acfae2eb8357012ed6568f53873209d3b6ea1f5123c4425ad6f733f2a8e8b5865fed063
+  languageName: node
+  linkType: hard
+
+"@mikro-orm/sql-js@npm:7.2.14":
+  version: 7.2.14
+  resolution: "@mikro-orm/sql-js@npm:7.2.14"
+  dependencies:
+    "@mikro-orm/sql": "npm:7.2.14"
+    kysely: "npm:0.29.9"
+    sql.js: "npm:1.17.0"
+  peerDependencies:
+    "@mikro-orm/core": 7.2.14
+  checksum: 10c0/4f58859f7db26f004efdcfe2d4a421908ecd053277b8c4a27f223d0bd8485cec3cbf7f3e3e8ccf3b04a79baefb3ec4a8d6b524cf7c5f5dea86dfc867ee3db0bf
+  languageName: node
+  linkType: hard
+
+"@mikro-orm/sql@npm:7.2.14":
+  version: 7.2.14
+  resolution: "@mikro-orm/sql@npm:7.2.14"
+  dependencies:
+    kysely: "npm:0.29.9"
+  peerDependencies:
+    "@mikro-orm/core": 7.2.14
+  checksum: 10c0/613b40bff3c35202c31de1f9927c4656b44a427be6d6f62226082e27a3167855167c553e575aee341a04f1ec02b12c6d297318fb9868f0b63bac453805b235fc
   languageName: node
   linkType: hard
 
@@ -4378,19 +4389,6 @@ __metadata:
     rxjs: ^7.2.0
     typeorm: ^0.3.0
   checksum: 10c0/0c5a59273cab43c5b7e4da189e6b9792b64309b32a09c7dbd4bcd6bf2e6ac58faeb3ae40067d3fe987ca857841031bf91c90416ae6824e3525e3e990eb5cf852
-  languageName: node
-  linkType: hard
-
-"@nestjs/typeorm@npm:12.0.3":
-  version: 12.0.3
-  resolution: "@nestjs/typeorm@npm:12.0.3"
-  peerDependencies:
-    "@nestjs/common": ^10.0.0 || ^11.0.0 || ^12.0.0
-    "@nestjs/core": ^10.0.0 || ^11.0.0 || ^12.0.0
-    reflect-metadata: ^0.1.13 || ^0.2.0
-    rxjs: ^7.2.0
-    typeorm: ^0.3.0 || ^1.0.0-dev
-  checksum: 10c0/62deb87f44a34942fd9b636e8113fb5702e07747c1af22d4695fafd5f36bcf37a972c32474409da962f9419118326486546ecada77af672b43824efeb2ed9fd7
   languageName: node
   linkType: hard
 
@@ -5764,16 +5762,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/sql.js@npm:1.16.1":
-  version: 1.16.1
-  resolution: "@types/sql.js@npm:1.16.1"
-  dependencies:
-    "@types/emscripten": "npm:*"
-    "@types/node": "npm:*"
-  checksum: 10c0/a279bc9ae3f8d33bbd604b3476ec27217ff9150d52ee88a58f0dc670b1de6d16c387eacb84498152dfaeb372d6462b40a015e00a2f6aa7ef5e7a512ecba90f79
-  languageName: node
-  linkType: hard
-
 "@types/sql.js@npm:1.4.9":
   version: 1.4.9
   resolution: "@types/sql.js@npm:1.4.9"
@@ -6606,13 +6594,6 @@ __metadata:
   version: 6.2.1
   resolution: "ansi-styles@npm:6.2.1"
   checksum: 10c0/5d1ec38c123984bcedd996eac680d548f31828bd679a66db2bdf11844634dde55fec3efa9c6bb1d89056a5e79c1ac540c4c784d592ea1d25028a92227d2f2d5c
-  languageName: node
-  linkType: hard
-
-"ansis@npm:^4.3.1":
-  version: 4.5.0
-  resolution: "ansis@npm:4.5.0"
-  checksum: 10c0/4c52dd5c40f0b2450cae3b581153ec25529e8f849f113658a6353f63ad7b647f2e2b27129ed58f00db554a420f41ec72ce153ec6bdf9db07550855a345482c6c
   languageName: node
   linkType: hard
 
@@ -8399,13 +8380,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dayjs@npm:^1.11.21":
-  version: 1.11.23
-  resolution: "dayjs@npm:1.11.23"
-  checksum: 10c0/69ab04bf19c676e44ab50cc2fca223d265f3dafd107151ef3b0f3ad74d360c37caa602abe62f87cb25d90bd9f6bee003698af47df5b0dbf10a998b7b5f3bb3f1
-  languageName: node
-  linkType: hard
-
 "dayjs@npm:^1.11.9":
   version: 1.11.13
   resolution: "dayjs@npm:1.11.13"
@@ -8446,31 +8420,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"decamelize@npm:7.0.0":
-  version: 7.0.0
-  resolution: "decamelize@npm:7.0.0"
-  checksum: 10c0/af372b31a94d35974c7e72aa16f07675f28608dfb26c754c5bf3d3a3f8113858f5f60d766d849634e341afefd317db5fe0a34b0d4852c61727ba7dbbc04e57e4
-  languageName: node
-  linkType: hard
-
 "decompress-response@npm:^6.0.0":
   version: 6.0.0
   resolution: "decompress-response@npm:6.0.0"
   dependencies:
     mimic-response: "npm:^3.1.0"
   checksum: 10c0/bd89d23141b96d80577e70c54fb226b2f40e74a6817652b80a116d7befb8758261ad073a8895648a29cc0a5947021ab66705cb542fa9c143c82022b27c5b175e
-  languageName: node
-  linkType: hard
-
-"dedent@npm:^1.7.2":
-  version: 1.7.2
-  resolution: "dedent@npm:1.7.2"
-  peerDependencies:
-    babel-plugin-macros: ^3.1.0
-  peerDependenciesMeta:
-    babel-plugin-macros:
-      optional: true
-  checksum: 10c0/acaff07cac355b93f17b1b17ebbb84d3cc55af6ab4b7814c3f505e061903e168bc6bf9ddce331552d64dee1525f0b4c549c9ade46aebfac6f69caaed74e90751
   languageName: node
   linkType: hard
 
@@ -8668,7 +8623,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dotenv@npm:^16.3.1, dotenv@npm:^16.6.1":
+"dotenv@npm:^16.3.1":
   version: 16.6.1
   resolution: "dotenv@npm:16.6.1"
   checksum: 10c0/15ce56608326ea0d1d9414a5c8ee6dcf0fffc79d2c16422b4ac2268e7e2d76ff5a572d37ffe747c377de12005f14b3cc22361e79fc7f1061cce81f77d2c973dc
@@ -10404,22 +10359,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:^10.5.0":
-  version: 10.5.0
-  resolution: "glob@npm:10.5.0"
-  dependencies:
-    foreground-child: "npm:^3.1.0"
-    jackspeak: "npm:^3.1.2"
-    minimatch: "npm:^9.0.4"
-    minipass: "npm:^7.1.2"
-    package-json-from-dist: "npm:^1.0.0"
-    path-scurry: "npm:^1.11.1"
-  bin:
-    glob: dist/esm/bin.mjs
-  checksum: 10c0/100705eddbde6323e7b35e1d1ac28bcb58322095bd8e63a7d0bef1a2cdafe0d0f7922a981b2b48369a4f8c1b077be5c171804534c3509dfe950dde15fbe6d828
-  languageName: node
-  linkType: hard
-
 "glob@npm:^7.1.3, glob@npm:^7.1.4, glob@npm:^7.2.3":
   version: 7.2.3
   resolution: "glob@npm:7.2.3"
@@ -11889,6 +11828,13 @@ __metadata:
   version: 0.29.6
   resolution: "kysely@npm:0.29.6"
   checksum: 10c0/262a2111944cc82dcb10e840fef4e374467abe0d6aa9c1272df2ca6199155c59bb0f3ca17f856c20b719cbdd5d2e641d3464faeab409680098dc35b514119798
+  languageName: node
+  linkType: hard
+
+"kysely@npm:0.29.9":
+  version: 0.29.9
+  resolution: "kysely@npm:0.29.9"
+  checksum: 10c0/e8b3893bddf7035bb7db8b4e31f15cd1870551f525b4f69791e13ffc481e6f062cdb2f18c9c857da08f09277b62168a77e2d8b0f8e4388242adb4d1b88eae7ba
   languageName: node
   linkType: hard
 
@@ -14476,19 +14422,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sha.js@npm:^2.4.12":
-  version: 2.4.12
-  resolution: "sha.js@npm:2.4.12"
-  dependencies:
-    inherits: "npm:^2.0.4"
-    safe-buffer: "npm:^5.2.1"
-    to-buffer: "npm:^1.2.0"
-  bin:
-    sha.js: bin.js
-  checksum: 10c0/9d36bdd76202c8116abbe152a00055ccd8a0099cb28fc17c01fa7bb2c8cffb9ca60e2ab0fe5f274ed6c45dc2633d8c39cf7ab050306c231904512ba9da4d8ab1
-  languageName: node
-  linkType: hard
-
 "shebang-command@npm:^2.0.0":
   version: 2.0.0
   resolution: "shebang-command@npm:2.0.0"
@@ -14696,13 +14629,6 @@ __metadata:
   version: 1.0.3
   resolution: "sprintf-js@npm:1.0.3"
   checksum: 10c0/ecadcfe4c771890140da5023d43e190b7566d9cf8b2d238600f31bec0fc653f328da4450eb04bd59a431771a8e9cc0e118f0aa3974b683a4981b4e07abc2a5bb
-  languageName: node
-  linkType: hard
-
-"sql-highlight@npm:^6.1.0":
-  version: 6.1.0
-  resolution: "sql-highlight@npm:6.1.0"
-  checksum: 10c0/9614f4608bfde8ea7bf9b2fe9233dcc99a619c91cbc3f5cd85a6fb5ad4b2177f4ac8ca4a0191f4243ff8aea3b6f2a1229efc88635298269e0049b2ac08bde263
   languageName: node
   linkType: hard
 
@@ -15530,17 +15456,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"to-buffer@npm:^1.2.0":
-  version: 1.2.2
-  resolution: "to-buffer@npm:1.2.2"
-  dependencies:
-    isarray: "npm:^2.0.5"
-    safe-buffer: "npm:^5.2.1"
-    typed-array-buffer: "npm:^1.0.3"
-  checksum: 10c0/56bc56352f14a2c4a0ab6277c5fc19b51e9534882b98eb068b39e14146591e62fa5b06bf70f7fed1626230463d7e60dca81e815096656e5e01c195c593873d12
-  languageName: node
-  linkType: hard
-
 "to-fast-properties@npm:^2.0.0":
   version: 2.0.0
   resolution: "to-fast-properties@npm:2.0.0"
@@ -15938,83 +15853,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typeorm@npm:0.3.31":
-  version: 0.3.31
-  resolution: "typeorm@npm:0.3.31"
-  dependencies:
-    "@sqltools/formatter": "npm:^1.2.5"
-    ansis: "npm:^4.3.1"
-    app-root-path: "npm:^3.1.0"
-    buffer: "npm:^6.0.3"
-    dayjs: "npm:^1.11.21"
-    debug: "npm:^4.4.3"
-    dedent: "npm:^1.7.2"
-    dotenv: "npm:^16.6.1"
-    glob: "npm:^10.5.0"
-    reflect-metadata: "npm:^0.2.2"
-    sha.js: "npm:^2.4.12"
-    sql-highlight: "npm:^6.1.0"
-    tslib: "npm:^2.8.1"
-    uuid: "npm:^11.1.1"
-    yargs: "npm:^17.7.3"
-  peerDependencies:
-    "@google-cloud/spanner": ^5.18.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
-    "@sap/hana-client": ^2.14.22
-    better-sqlite3: ^8.0.0 || ^9.0.0 || ^10.0.0 || ^11.0.0 || ^12.0.0
-    ioredis: ^5.0.4
-    mongodb: ^5.8.0 || ^6.0.0
-    mssql: ^9.1.1 || ^10.0.0 || ^11.0.0 || ^12.0.0
-    mysql2: ^2.2.5 || ^3.0.1
-    oracledb: ^6.3.0 || ^7.0.0
-    pg: ^8.5.1
-    pg-native: ^3.0.0
-    pg-query-stream: ^4.0.0
-    redis: ^3.1.1 || ^4.0.0 || ^5.0.14
-    sql.js: ^1.4.0
-    sqlite3: ^5.0.3 || ^6.0.0
-    ts-node: ^10.7.0
-    typeorm-aurora-data-api-driver: ^2.0.0 || ^3.0.0
-  peerDependenciesMeta:
-    "@google-cloud/spanner":
-      optional: true
-    "@sap/hana-client":
-      optional: true
-    better-sqlite3:
-      optional: true
-    ioredis:
-      optional: true
-    mongodb:
-      optional: true
-    mssql:
-      optional: true
-    mysql2:
-      optional: true
-    oracledb:
-      optional: true
-    pg:
-      optional: true
-    pg-native:
-      optional: true
-    pg-query-stream:
-      optional: true
-    redis:
-      optional: true
-    sql.js:
-      optional: true
-    sqlite3:
-      optional: true
-    ts-node:
-      optional: true
-    typeorm-aurora-data-api-driver:
-      optional: true
-  bin:
-    typeorm: cli.js
-    typeorm-ts-node-commonjs: cli-ts-node-commonjs.js
-    typeorm-ts-node-esm: cli-ts-node-esm.js
-  checksum: 10c0/c49e6fd237e58780b8e0ca1989778c791c38fc737cd9f99dc38dfa43133e1da7350c7b84ebde0462c73e5d8aea4736afdea63a332963b49117d32bc5504d4c46
-  languageName: node
-  linkType: hard
-
 "typescript@npm:4.5.2":
   version: 4.5.2
   resolution: "typescript@npm:4.5.2"
@@ -16287,15 +16125,6 @@ __metadata:
   bin:
     uuid: dist/bin/uuid
   checksum: 10c0/1607dd32ac7fc22f2d8f77051e6a64845c9bce5cd3dd8aa0070c074ec73e666a1f63c7b4e0f4bf2bc8b9d59dc85a15e17807446d9d2b17c8485fbc2147b27f9b
-  languageName: node
-  linkType: hard
-
-"uuid@npm:^11.1.1":
-  version: 11.1.1
-  resolution: "uuid@npm:11.1.1"
-  bin:
-    uuid: dist/esm/bin/uuid
-  checksum: 10c0/9e3af58eba872ece5a5e76f4773a94fc78a0ef2c2444c38dbe6b42f41dadf76c01850fd783604f27986f6195e6286aef064d45987d401b2a33127b98ddf7c0c5
   languageName: node
   linkType: hard
 
@@ -16721,21 +16550,6 @@ __metadata:
     y18n: "npm:^5.0.5"
     yargs-parser: "npm:^21.1.1"
   checksum: 10c0/ccd7e723e61ad5965fffbb791366db689572b80cca80e0f96aad968dfff4156cd7cd1ad18607afe1046d8241e6fb2d6c08bf7fa7bfb5eaec818735d8feac8f05
-  languageName: node
-  linkType: hard
-
-"yargs@npm:^17.7.3":
-  version: 17.7.3
-  resolution: "yargs@npm:17.7.3"
-  dependencies:
-    cliui: "npm:^8.0.1"
-    escalade: "npm:^3.1.1"
-    get-caller-file: "npm:^2.0.5"
-    require-directory: "npm:^2.1.1"
-    string-width: "npm:^4.2.3"
-    y18n: "npm:^5.0.5"
-    yargs-parser: "npm:^21.1.1"
-  checksum: 10c0/7a28572f7e785a57886e34fdbddb9b28756dec552e1453d5f6e7cdd00ad8721a4e8c4321d33683f5e61cacb36ad43258adbb48396b71ec4ed14abee0fc0d0c1f
   languageName: node
   linkType: hard
 

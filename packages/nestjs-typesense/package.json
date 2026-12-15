@@ -9,7 +9,8 @@
   "license": "BSD 3-Clause",
   "type": "module",
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./src/index.ts",
+    "./mikro-orm": "./src/mikro-orm/subscriber.ts"
   },
   "main": "src/index.ts",
   "files": [
@@ -22,6 +23,8 @@
   },
   "devDependencies": {
     "@babel/runtime": "7.29.20",
+    "@mikro-orm/core": "7.2.14",
+    "@mikro-orm/sql-js": "7.2.14",
     "@nestjs/common": "12.7.0",
     "@nestjs/core": "12.7.0",
     "@nestjs/platform-express": "12.7.0",
@@ -33,11 +36,17 @@
     "typesense": "3.3.0"
   },
   "peerDependencies": {
+    "@mikro-orm/core": "^7.2.14",
     "@nestjs/common": "^12.7.0",
     "@nestjs/core": "^12.7.0",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2",
     "typesense": "^3.3.0"
+  },
+  "peerDependenciesMeta": {
+    "@mikro-orm/core": {
+      "optional": true
+    }
   },
   "publishConfig": {
     "exports": {
@@ -46,6 +55,11 @@
         "import": "./dist/index.js",
         "types": "./dist/index.d.ts",
         "default": "./dist/index.js"
+      },
+      "./mikro-orm": {
+        "types": "./dist/mikro-orm/subscriber.d.ts",
+        "import": "./dist/mikro-orm/subscriber.js",
+        "default": "./dist/mikro-orm/subscriber.js"
       }
     },
     "main": "dist/index.js",

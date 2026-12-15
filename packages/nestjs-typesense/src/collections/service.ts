@@ -2,14 +2,14 @@ import type { OnModuleInit }           from '@nestjs/common'
 import type { CollectionCreateSchema } from 'typesense'
 import type { CollectionSchema }       from 'typesense'
 
-import type { TypesenseModuleOptions } from '../config.js'
+import type { TypesenseModuleOptions } from '../module/config.js'
 
 import { Inject }                      from '@nestjs/common'
 import { Injectable }                  from '@nestjs/common'
 import { Client }                      from 'typesense'
 import { Errors }                      from 'typesense'
 
-import { MODULE_OPTIONS_TOKEN }        from '../config.js'
+import { MODULE_OPTIONS_TOKEN }        from '../module/config.js'
 import { checkSchema }                 from './schema.js'
 
 @Injectable()
