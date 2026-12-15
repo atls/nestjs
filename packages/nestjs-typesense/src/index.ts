@@ -1,4 +1,9 @@
-export * from './collections/index.js'
-export * from './decorators/index.js'
-export * from './metadata/index.js'
-export * from './module/index.js'
+export { TypesenseModule }              from './module.js'
+export type {
+  TypesenseModuleOptions,
+  TypesenseModuleAsyncOptions,
+  TypesenseOptionsFactory,
+} from './config.js'
+export { TypesenseCollections }         from './collections/service.js'
+export { TypesenseConfigurationError }  from './errors/configuration.js'
+export { TypesenseSchemaMismatchError } from './errors/schema-mismatch.js'

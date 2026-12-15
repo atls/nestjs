@@ -1,7 +1,8 @@
-import type { INestApplication }             from '@nestjs/common'
+import type { TestingModule }                from '@nestjs/testing'
 import type { StartedTestContainer }         from 'testcontainers'
 import type { Repository }                   from 'typeorm'
 
+import assert                                from 'node:assert/strict'
 import { after }                             from 'node:test'
 import { before }                            from 'node:test'
 import { describe }                          from 'node:test'
@@ -13,59 +14,11 @@ import { GenericContainer }                  from 'testcontainers'
 import { Wait }                              from 'testcontainers'
 import { Client }                            from 'typesense'
 
-import { TYPESENSE_MODULE_OPTIONS }          from '@atls/nestjs-typesense'
+import { TypesenseModule }                   from '@atls/nestjs-typesense'
 
 import { TypesenseTypeOrmIntegrationModule } from './src/index.js'
 import { TestEntity }                        from './src/test.entity.js'
-
-const TYPESENSE_WAIT_TIMEOUT = 5000
-const TYPESENSE_WAIT_INTERVAL = 100
-
-const waitForTypesenseFound = async (
-  search: () => Promise<{ found?: number }>,
-  expectedFound: number
-): Promise<void> => {
-  const endTime = Date.now() + TYPESENSE_WAIT_TIMEOUT
-  let lastFound: number | undefined
-  let lastError: unknown
-
-  return new Promise((resolve, reject) => {
-    const poll = async (): Promise<void> => {
-      if (Date.now() > endTime) {
-        if (lastError instanceof Error) {
-          reject(new Error(`Timeout waiting for Typesense search result: ${lastError.message}`))
-          return
-        }
-
-        reject(
-          new Error(
-            `Timeout waiting for Typesense search result: expected ${expectedFound}, received ${lastFound ?? 0}`
-          )
-        )
-        return
-      }
-
-      try {
-        const result = await search()
-        lastFound = result.found
-        lastError = undefined
-
-        if (lastFound === expectedFound) {
-          resolve()
-          return
-        }
-      } catch (error) {
-        lastError = error
-      }
-
-      setTimeout(() => {
-        poll().catch(reject)
-      }, TYPESENSE_WAIT_INTERVAL)
-    }
-
-    poll().catch(reject)
-  })
-}
+import { schemaFor }                         from '../src/index.js'
 
 const searchCompanyByEmployees = async (
   client: Client,
@@ -73,19 +26,19 @@ const searchCompanyByEmployees = async (
 ): Promise<{ found?: number }> =>
   client.collections('test').documents().search({
     q: 'Stark',
-    query_by: 'company',
+    query_by: 'companyName',
     filter_by: filter,
   })
 
-describe('typesense-typeorm', { timeout: 30000 }, () => {
-  let typesense: StartedTestContainer
+describe('typesense-typeorm', { timeout: 120000 }, () => {
+  let typesense: StartedTestContainer | undefined
   let repository: Repository<TestEntity>
   let client: Client
-  let app: INestApplication
+  let app: TestingModule | undefined
 
   before(async () => {
-    typesense = await new GenericContainer('typesense/typesense:27.0')
-      .withWaitStrategy(Wait.forLogMessage('Peer refresh succeeded!'))
+    typesense = await new GenericContainer('typesense/typesense:30.2')
+      .withWaitStrategy(Wait.forHttp('/health', 8108).forStatusCode(200))
       .withEnvironment({
         TYPESENSE_DATA_DIR: '/tmp',
         TYPESENSE_API_KEY: 'test',
@@ -93,44 +46,48 @@ describe('typesense-typeorm', { timeout: 30000 }, () => {
       .withExposedPorts(8108)
       .start()
 
-    const testModule = await Test.createTestingModule({
-      imports: [TypesenseTypeOrmIntegrationModule],
-    })
-      .overrideProvider(TYPESENSE_MODULE_OPTIONS)
-      .useValue({
-        apiKey: 'test',
-        nodes: [
-          {
-            host: typesense.getHost(),
-            protocol: 'http',
-            port: typesense.getMappedPort(8108),
+    app = await Test.createTestingModule({
+      imports: [
+        TypesenseModule.register({
+          global: true,
+          mode: 'ensure',
+          collections: [schemaFor(TestEntity)],
+          client: {
+            apiKey: 'test',
+            nodes: [
+              { host: typesense.getHost(), protocol: 'http', port: typesense.getMappedPort(8108) },
+            ],
           },
-        ],
-      })
-      .compile()
-
-    app = testModule.createNestApplication()
-
+        }),
+        TypesenseTypeOrmIntegrationModule,
+      ],
+    }).compile()
     await app.init()
-
-    repository = testModule.get(getRepositoryToken(TestEntity))
-    client = testModule.get(Client)
+    repository = app.get(getRepositoryToken(TestEntity))
+    client = app.get(Client)
   })
 
   after(async () => {
-    await app.close()
-    await typesense.stop()
+    try {
+      await app?.close()
+    } finally {
+      await typesense?.stop()
+    }
   })
 
   it(`find after create`, async () => {
-    await repository.save(
-      repository.create({
-        company: 'Stark Corp',
-        employees: 1031,
+    const entity = await repository.save(
+      Object.assign(repository.create({ company: 'Stark Corp', employees: 1031 }), {
+        internal: 'private',
       })
     )
+    assert.deepEqual(await client.collections('test').documents(String(entity.id)).retrieve(), {
+      id: String(entity.id),
+      companyName: 'Stark Corp',
+      employees: 1031,
+    })
 
-    await waitForTypesenseFound(async () => searchCompanyByEmployees(client, 'employees:>1000'), 1)
+    assert.equal((await searchCompanyByEmployees(client, 'employees:>1000')).found, 1)
   })
 
   it(`find after update`, async () => {
@@ -141,12 +98,12 @@ describe('typesense-typeorm', { timeout: 30000 }, () => {
       })
     )
 
-    await waitForTypesenseFound(async () => searchCompanyByEmployees(client, 'employees:=10'), 1)
+    assert.equal((await searchCompanyByEmployees(client, 'employees:=10')).found, 1)
 
     entity.employees = 1031
 
     await repository.save(entity)
 
-    await waitForTypesenseFound(async () => searchCompanyByEmployees(client, 'employees:>1000'), 2)
+    assert.equal((await searchCompanyByEmployees(client, 'employees:>1000')).found, 2)
   })
 })

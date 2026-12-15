@@ -1,57 +1,50 @@
-/* eslint-disable max-classes-per-file */
-
 import type { OnModuleInit }              from '@nestjs/common'
+import type { OnModuleDestroy }           from '@nestjs/common'
 import type { EntitySubscriberInterface } from 'typeorm'
-import type { UpdateEvent }               from 'typeorm'
-import type { InsertEvent }               from 'typeorm'
 
-import { Logger }                         from '@atls/logger'
 import { Injectable }                     from '@nestjs/common'
 import { DataSource }                     from 'typeorm'
+import { Client }                         from 'typesense'
 
-import { TypesenseMetadataRegistry }      from '@atls/nestjs-typesense'
+import { documentFor }                    from '../decorators.js'
+import { hasSchema }                      from '../decorators.js'
+import { schemaFor }                      from '../decorators.js'
 
-import { EntityToDocumentMapper }         from '../typesense/index.js'
+type IndexedEntity = Record<string, unknown> & { id?: number | string }
 
 @Injectable()
-export class TypeOrmListenersBuilder implements OnModuleInit {
-  private readonly logger = new Logger(TypeOrmListenersBuilder.name)
+export class TypeOrmListenersBuilder implements OnModuleInit, OnModuleDestroy {
+  private readonly subscribers = new Set<EntitySubscriberInterface<IndexedEntity>>()
 
   constructor(
-    private readonly registry: TypesenseMetadataRegistry,
-    private readonly mapper: EntityToDocumentMapper,
+    private readonly client: Client,
     private readonly connection: DataSource
   ) {}
 
   onModuleInit(): void {
-    this.build()
+    for (const { target } of this.connection.entityMetadatas) {
+      if (typeof target !== 'function' || !hasSchema(target)) continue
+      const collection = this.client.collections(schemaFor(target).name)
+      const subscriber: EntitySubscriberInterface<IndexedEntity> = {
+        listenTo: () => target,
+        afterInsert: async ({ entity }) => {
+          await collection.documents().create(documentFor(target, entity))
+        },
+        afterUpdate: async ({ entity }) => {
+          if (entity?.id == null) return
+          await collection.documents(String(entity.id)).update(documentFor(target, entity))
+        },
+      }
+      this.connection.subscribers.push(subscriber)
+      this.subscribers.add(subscriber)
+    }
   }
 
-  build(): void {
-    for (const target of this.registry.getTargets()) {
-      const Subscriber = class EntitySubscriber implements EntitySubscriberInterface {
-        constructor(
-          private readonly mapper: EntityToDocumentMapper,
-          connection: DataSource
-        ) {
-          connection.subscribers.push(this)
-        }
-
-        listenTo() {
-          return target
-        }
-
-        afterInsert(event: InsertEvent<unknown>): void {
-          this.mapper.insert(event.entity as Record<string, unknown> & { id?: number | string })
-        }
-
-        afterUpdate(event: UpdateEvent<unknown>): void {
-          this.mapper.update(event.entity as Record<string, unknown> & { id?: number | string })
-        }
-      }
-
-      // eslint-disable-next-line no-new
-      new Subscriber(this.mapper, this.connection)
+  onModuleDestroy(): void {
+    for (const subscriber of this.subscribers) {
+      const index = this.connection.subscribers.indexOf(subscriber)
+      if (index >= 0) this.connection.subscribers.splice(index, 1)
     }
+    this.subscribers.clear()
   }
 }

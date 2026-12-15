@@ -2,18 +2,17 @@ import { PrimaryGeneratedColumn } from 'typeorm'
 import { Entity }                 from 'typeorm'
 import { Column }                 from 'typeorm'
 
-import { Schema }                 from '@atls/nestjs-typesense'
-import { Field }                  from '@atls/nestjs-typesense'
+import { Schema }                 from '../../src/index.js'
+import { Field }                  from '../../src/index.js'
 
 @Entity()
 @Schema({ name: 'test' })
 export class TestEntity {
-  @Field('string')
   @PrimaryGeneratedColumn()
   id!: number
 
   @Column()
-  @Field('string')
+  @Field('string', { name: 'companyName' })
   company!: string
 
   @Column()
