@@ -4,8 +4,8 @@ import { it }                           from 'node:test'
 import { Client }                       from 'typesense'
 import { Errors }                       from 'typesense'
 
-import { TypesenseSchemaMismatchError } from '../schema-mismatch.js'
-import { TypesenseCollections }         from '../service.js'
+import { TypesenseSchemaMismatchError } from '../../schema/mismatch.error.js'
+import { TypesenseCollections }         from '../../service.js'
 
 const schema = { name: 'items', fields: [{ name: 'title', type: 'string' as const }] }
 const options = {

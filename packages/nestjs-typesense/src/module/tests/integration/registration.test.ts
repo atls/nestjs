@@ -1,4 +1,4 @@
-import type { TypesenseModuleOptions } from '../../index.js'
+import type { TypesenseModuleOptions } from '../../../index.js'
 
 import assert                          from 'node:assert/strict'
 import { it }                          from 'node:test'
@@ -7,9 +7,9 @@ import { Module }                      from '@nestjs/common'
 import { Test }                        from '@nestjs/testing'
 import { Client }                      from 'typesense'
 
-import { TypesenseCollections }        from '../../index.js'
-import { TypesenseConfigurationError } from '../../index.js'
-import { TypesenseModule }             from '../../index.js'
+import { TypesenseCollections }        from '../../../index.js'
+import { TypesenseConfigurationError } from '../../../index.js'
+import { TypesenseModule }             from '../../../index.js'
 
 const schema = { name: 'items', fields: [{ name: 'title', type: 'string' as const }] }
 const options: TypesenseModuleOptions = {
