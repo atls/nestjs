@@ -1,6 +1,6 @@
 {
   "name": "@atls/nestjs-typesense",
-  "version": "0.0.18",
+  "version": "1.0.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/atls/nestjs.git",
