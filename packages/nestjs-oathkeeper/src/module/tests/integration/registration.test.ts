@@ -2,7 +2,7 @@
 
 import type { TestingModule }           from '@nestjs/testing'
 
-import type { OathkeeperModuleOptions } from '../../src/module/interfaces.js'
+import type { OathkeeperModuleOptions } from '../../interfaces.js'
 
 import assert                           from 'node:assert/strict'
 import { afterEach }                    from 'node:test'
@@ -12,12 +12,12 @@ import { it }                           from 'node:test'
 import { Module }                       from '@nestjs/common'
 import { Test }                         from '@nestjs/testing'
 
-import { OATHKEEPER_DECISION_CLIENT }   from '../../src/constants.js'
-import { OATHKEEPER_MODULE_OPTIONS }    from '../../src/constants.js'
-import { OathkeeperDecisionService }    from '../../src/decision.js'
-import { OathkeeperModuleOptionsError } from '../../src/errors/index.js'
-import { OathkeeperIdentityMiddleware } from '../../src/middleware.js'
-import { OathkeeperModule }             from '../../src/module/index.js'
+import { OATHKEEPER_DECISION_CLIENT }   from '../../../constants.js'
+import { OATHKEEPER_MODULE_OPTIONS }    from '../../../constants.js'
+import { OathkeeperDecisionService }    from '../../../decision.js'
+import { OathkeeperModuleOptionsError } from '../../../errors/index.js'
+import { OathkeeperIdentityMiddleware } from '../../../middleware.js'
+import { OathkeeperModule }             from '../../index.js'
 
 describe('OathkeeperModule', () => {
   let moduleRef: TestingModule | undefined
