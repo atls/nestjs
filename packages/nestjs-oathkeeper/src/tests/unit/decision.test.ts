@@ -1,14 +1,14 @@
-import type { OathkeeperDecisionClient }        from '../client.js'
-import type { OathkeeperHeaders }               from '../interfaces.js'
-import type { OathkeeperModuleOptions }         from '../module/interfaces.js'
+import type { OathkeeperDecisionClient }        from '../../client.js'
+import type { OathkeeperHeaders }               from '../../interfaces.js'
+import type { OathkeeperModuleOptions }         from '../../module/interfaces.js'
 
 import assert                                   from 'node:assert/strict'
 import { describe }                             from 'node:test'
 import { it }                                   from 'node:test'
 
-import { OathkeeperDecisionService }            from '../decision.js'
-import { OathkeeperDecisionConfigurationError } from '../errors/index.js'
-import { OathkeeperDecisionRequestError }       from '../errors/index.js'
+import { OathkeeperDecisionService }            from '../../decision.js'
+import { OathkeeperDecisionConfigurationError } from '../../errors/index.js'
+import { OathkeeperDecisionRequestError }       from '../../errors/index.js'
 
 describe('OathkeeperDecisionService', () => {
   it('calls the Decisions API with forwarded request headers', async () => {
@@ -66,39 +66,40 @@ describe('OathkeeperDecisionService', () => {
     })
   })
 
-  it('maps Oathkeeper denial responses to decision results', async () => {
-    const client: OathkeeperDecisionClient = {
-      async decide() {
-        return {
-          status: 403,
-          headers: new Headers(),
-        }
-      },
-    }
+  for (const status of [401, 403] as const) {
+    it(`maps a ${status} denial to a decision result`, async () => {
+      const client: OathkeeperDecisionClient = {
+        async decide() {
+          return {
+            status,
+            headers: new Headers(),
+          }
+        },
+      }
 
-    const service = new OathkeeperDecisionService(client, {
-      urls: {
-        api: 'http://oathkeeper-api:4456',
-      },
-      decision: {
-        forwardedHost: 'app.example.com',
-      },
+      const service = new OathkeeperDecisionService(client, {
+        urls: {
+          api: 'http://oathkeeper-api:4456',
+        },
+        decision: {
+          forwardedHost: 'app.example.com',
+        },
+      })
+
+      const result = await service.decide({
+        method: 'POST',
+        uri: '/restricted',
+      })
+
+      assert.deepEqual(result, {
+        allowed: false,
+        status,
+        headers: {},
+        authorization: undefined,
+        user: undefined,
+      })
     })
-
-    const result = await service.decide({
-      method: 'POST',
-      uri: '/restricted',
-    })
-
-    assert.deepEqual(result, {
-      allowed: false,
-      status: 403,
-      headers: {},
-      authorization: undefined,
-      user: undefined,
-    })
-  })
-
+  }
   it('throws typed request errors for provider failures', async () => {
     const client: OathkeeperDecisionClient = {
       async decide() {

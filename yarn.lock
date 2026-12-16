@@ -878,8 +878,6 @@ __metadata:
     "@aws-sdk/types": "npm:^3.357.0"
     "@nestjs/common": "npm:12.7.0"
     "@nestjs/core": "npm:12.7.0"
-    "@nestjs/platform-express": "npm:12.7.0"
-    "@nestjs/testing": "npm:12.7.0"
     reflect-metadata: "npm:0.2.2"
     rxjs: "npm:^7.8.1"
   peerDependencies:

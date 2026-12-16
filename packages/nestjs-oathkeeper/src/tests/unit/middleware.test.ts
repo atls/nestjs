@@ -1,15 +1,16 @@
-import type { OathkeeperDecisionService } from '../decision.js'
-import type { OathkeeperDecisionRequest } from '../interfaces.js'
-import type { OathkeeperDecisionResult }  from '../interfaces.js'
-import type { OathkeeperHttpRequest }     from '../interfaces.js'
+import type { OathkeeperDecisionService } from '../../decision.js'
+import type { OathkeeperDecisionRequest } from '../../interfaces.js'
+import type { OathkeeperDecisionResult }  from '../../interfaces.js'
+import type { OathkeeperHttpRequest }     from '../../interfaces.js'
 
 import assert                             from 'node:assert/strict'
 import { describe }                       from 'node:test'
 import { it }                             from 'node:test'
 
 import { ForbiddenException }             from '@nestjs/common'
+import { UnauthorizedException }          from '@nestjs/common'
 
-import { OathkeeperIdentityMiddleware }   from '../middleware.js'
+import { OathkeeperIdentityMiddleware }   from '../../middleware.js'
 
 const createMiddleware = (
   result: OathkeeperDecisionResult,
@@ -87,54 +88,60 @@ describe('OathkeeperIdentityMiddleware', () => {
     assert.equal(request.headers['x-user'], 'user-1')
   })
 
-  it('throws on denied requests in enforce mode', async () => {
-    const middleware = createMiddleware({
-      allowed: false,
-      status: 403,
-      headers: {},
-    })
-    const request: OathkeeperHttpRequest = {
-      method: 'GET',
-      hostname: 'app.example.com',
-      url: '/assets',
-      headers: {
-        'x-forwarded-proto': 'https',
-      },
-    }
-    let called = false
+  for (const status of [401, 403] as const) {
+    it(`stops a denied request with ${status} in enforce mode`, async () => {
+      const middleware = createMiddleware({
+        allowed: false,
+        status,
+        headers: {},
+      })
+      const request: OathkeeperHttpRequest = {
+        method: 'GET',
+        hostname: 'app.example.com',
+        url: '/assets',
+        headers: {
+          'x-forwarded-proto': 'https',
+        },
+      }
+      let called = false
 
-    await assert.rejects(async () => {
+      await assert.rejects(
+        async () => {
+          await middleware.use(request, undefined, () => {
+            called = true
+          })
+        },
+        status === 401 ? UnauthorizedException : ForbiddenException
+      )
+      assert.equal(called, false)
+    })
+
+    it(`continues without identity headers on ${status} in enrich mode`, async () => {
+      const middleware = createMiddleware(
+        {
+          allowed: false,
+          status,
+          headers: { authorization: 'ignored', 'x-user': 'ignored' },
+        },
+        'enrich'
+      )
+      const request: OathkeeperHttpRequest = {
+        method: 'GET',
+        hostname: 'app.example.com',
+        url: '/assets',
+        headers: {
+          'x-forwarded-proto': 'https',
+        },
+      }
+      let called = false
+
       await middleware.use(request, undefined, () => {
         called = true
       })
-    }, ForbiddenException)
-    assert.equal(called, false)
-  })
 
-  it('lets denied requests continue in explicit enrich mode', async () => {
-    const middleware = createMiddleware(
-      {
-        allowed: false,
-        status: 403,
-        headers: {},
-      },
-      'enrich'
-    )
-    const request: OathkeeperHttpRequest = {
-      method: 'GET',
-      hostname: 'app.example.com',
-      url: '/assets',
-      headers: {
-        'x-forwarded-proto': 'https',
-      },
-    }
-    let called = false
-
-    await middleware.use(request, undefined, () => {
-      called = true
+      assert.equal(called, true)
+      assert.equal(request.headers.authorization, undefined)
+      assert.equal(request.headers['x-user'], undefined)
     })
-
-    assert.equal(called, true)
-    assert.equal(request.headers.authorization, undefined)
-  })
+  }
 })
