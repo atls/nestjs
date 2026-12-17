@@ -125,6 +125,14 @@ describe('ConnectRPC over HTTP/2 gRPC', () => {
     })
   })
 
+  it('accepts a valid nested payload using the exported validator', async () => {
+    const response = await client.testValidation({
+      id: 'root@example.com',
+      child: { id: 'child@example.com' },
+    })
+    assert.equal(response.id, 'root@example.com')
+  })
+
   it('preserves the validation status code and nested error details', async () => {
     await assert.rejects(
       async () => client.testValidation({ id: 'test', child: { id: 'test' } }),

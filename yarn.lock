@@ -265,18 +265,18 @@ __metadata:
     "@nestjs/testing": "npm:12.7.2"
     "@types/node": "npm:24.19.1"
     class-transformer: "npm:0.5.1"
-    class-validator: "npm:0.14.1"
+    class-validator: "npm:0.15.1"
     reflect-metadata: "npm:0.2.2"
     rxjs: "npm:7.8.1"
   peerDependencies:
     "@atls/nestjs-validation": "workspace:*"
     "@bufbuild/protobuf": ^2.17.0
     "@connectrpc/connect": ^2.4.1
-    "@nestjs/common": ^12
-    "@nestjs/core": ^12
-    "@nestjs/microservices": ^12
+    "@nestjs/common": 12.7.2
+    "@nestjs/core": 12.7.2
+    "@nestjs/microservices": 12.7.2
     class-transformer: ^0.5
-    class-validator: ^0.14
+    class-validator: 0.15.1
     reflect-metadata: ^0.2
     rxjs: ^7
   languageName: unknown
@@ -462,21 +462,22 @@ __metadata:
     "@atls/grpc-error-status": "npm:0.0.3"
     "@grpc/grpc-js": "npm:1.12.5"
     "@jest/globals": "npm:29.7.0"
-    "@nestjs/common": "npm:10.4.15"
-    "@nestjs/core": "npm:10.4.15"
-    "@nestjs/microservices": "npm:10.4.15"
-    "@nestjs/testing": "npm:10.4.15"
+    "@nestjs/common": "npm:12.7.2"
+    "@nestjs/core": "npm:12.7.2"
+    "@nestjs/microservices": "npm:12.7.2"
+    "@nestjs/platform-express": "npm:12.7.2"
+    "@nestjs/testing": "npm:12.7.2"
     class-transformer: "npm:0.5.1"
-    class-validator: "npm:0.14.1"
+    class-validator: "npm:0.15.1"
     get-port: "npm:7.1.0"
     reflect-metadata: "npm:0.2.2"
     rxjs: "npm:7.8.1"
     supertest: "npm:6.3.4"
   peerDependencies:
-    "@nestjs/common": 10
-    "@nestjs/core": 10
-    "@nestjs/microservices": 10
-    class-validator: 0.14
+    "@nestjs/common": 12.7.2
+    "@nestjs/core": 12.7.2
+    "@nestjs/microservices": 12.7.2
+    class-validator: 0.15.1
     reflect-metadata: 0.2
     rxjs: 7
   languageName: unknown
@@ -964,18 +965,18 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@atls/nestjs-validation@workspace:packages/nestjs-validation"
   dependencies:
-    "@nestjs/common": "npm:12.2.0"
-    "@nestjs/core": "npm:12.2.0"
+    "@nestjs/common": "npm:12.7.2"
+    "@nestjs/core": "npm:12.7.2"
     "@types/node": "npm:24.19.1"
     class-transformer: "npm:0.5.1"
-    class-validator: "npm:^0.14.0"
+    class-validator: "npm:0.15.1"
     reflect-metadata: "npm:0.2.2"
     rxjs: "npm:^7.8.1"
   peerDependencies:
-    "@nestjs/common": ^12
-    "@nestjs/core": ^12
+    "@nestjs/common": 12.7.2
+    "@nestjs/core": 12.7.2
     class-transformer: 0.5
-    class-validator: ^0.14
+    class-validator: 0.15.1
     reflect-metadata: ^0.1 || ^0.2
     rxjs: ^7
   languageName: unknown
@@ -3633,27 +3634,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nestjs/common@npm:10.4.15":
-  version: 10.4.15
-  resolution: "@nestjs/common@npm:10.4.15"
-  dependencies:
-    iterare: "npm:1.2.1"
-    tslib: "npm:2.8.1"
-    uid: "npm:2.0.2"
-  peerDependencies:
-    class-transformer: "*"
-    class-validator: "*"
-    reflect-metadata: ^0.1.12 || ^0.2.0
-    rxjs: ^7.1.0
-  peerDependenciesMeta:
-    class-transformer:
-      optional: true
-    class-validator:
-      optional: true
-  checksum: 10c0/9566993fd3f805df2be632f5a16ca90d81b0deeb50e1e7cde4a49d4948c0d8d7db58b42ded70f35061e95e91a40d2adcd9e19cb2771090114eb737f62d2ea4c6
-  languageName: node
-  linkType: hard
-
 "@nestjs/common@npm:11.1.27":
   version: 11.1.27
   resolution: "@nestjs/common@npm:11.1.27"
@@ -3818,34 +3798,6 @@ __metadata:
     "@nestjs/websockets":
       optional: true
   checksum: 10c0/57be2fc7617041558e90a92ec7c6f1011ed2bab8bfe5c5c02db5f5a03115e5e7347c06be0117767ce7d6c748fbe81ff075fc50190c998d30bbf25fd20e6f4ab8
-  languageName: node
-  linkType: hard
-
-"@nestjs/core@npm:10.4.15":
-  version: 10.4.15
-  resolution: "@nestjs/core@npm:10.4.15"
-  dependencies:
-    "@nuxtjs/opencollective": "npm:0.3.2"
-    fast-safe-stringify: "npm:2.1.1"
-    iterare: "npm:1.2.1"
-    path-to-regexp: "npm:3.3.0"
-    tslib: "npm:2.8.1"
-    uid: "npm:2.0.2"
-  peerDependencies:
-    "@nestjs/common": ^10.0.0
-    "@nestjs/microservices": ^10.0.0
-    "@nestjs/platform-express": ^10.0.0
-    "@nestjs/websockets": ^10.0.0
-    reflect-metadata: ^0.1.12 || ^0.2.0
-    rxjs: ^7.1.0
-  peerDependenciesMeta:
-    "@nestjs/microservices":
-      optional: true
-    "@nestjs/platform-express":
-      optional: true
-    "@nestjs/websockets":
-      optional: true
-  checksum: 10c0/68958efca25b28ea38bcfc810751c626a913a848d9ec86aab0a6021e708632b95585f0da5d5c2b0513bb64cacfc97d391b45ec002b718a8e90fdda1b4354bed1
   languageName: node
   linkType: hard
 
@@ -4196,49 +4148,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nestjs/microservices@npm:10.4.15":
-  version: 10.4.15
-  resolution: "@nestjs/microservices@npm:10.4.15"
-  dependencies:
-    iterare: "npm:1.2.1"
-    tslib: "npm:2.8.1"
-  peerDependencies:
-    "@grpc/grpc-js": "*"
-    "@nestjs/common": ^10.0.0
-    "@nestjs/core": ^10.0.0
-    "@nestjs/websockets": ^10.0.0
-    amqp-connection-manager: "*"
-    amqplib: "*"
-    cache-manager: "*"
-    ioredis: "*"
-    kafkajs: "*"
-    mqtt: "*"
-    nats: "*"
-    reflect-metadata: ^0.1.12 || ^0.2.0
-    rxjs: ^7.1.0
-  peerDependenciesMeta:
-    "@grpc/grpc-js":
-      optional: true
-    "@nestjs/websockets":
-      optional: true
-    amqp-connection-manager:
-      optional: true
-    amqplib:
-      optional: true
-    cache-manager:
-      optional: true
-    ioredis:
-      optional: true
-    kafkajs:
-      optional: true
-    mqtt:
-      optional: true
-    nats:
-      optional: true
-  checksum: 10c0/be5cc7daa0b80e894037f437e0a094ed7e05616d962abce574ff4d1024c5865ff4e68ba3ab4f5fa1d265a9b5cc30677b8812f3340cbab848f87525dbc049570b
-  languageName: node
-  linkType: hard
-
 "@nestjs/microservices@npm:11.2.7":
   version: 11.2.7
   resolution: "@nestjs/microservices@npm:11.2.7"
@@ -4466,25 +4375,6 @@ __metadata:
     "@nestjs/platform-express":
       optional: true
   checksum: 10c0/3cbd36d578975435fab92e865f7bf19759d60dd065ace7493f38a16369e04fbf164b5f961f47dc1fdd1fe2ab753acd82c5c4b7671adc9e73caf2ae0ea58c7bc6
-  languageName: node
-  linkType: hard
-
-"@nestjs/testing@npm:10.4.15":
-  version: 10.4.15
-  resolution: "@nestjs/testing@npm:10.4.15"
-  dependencies:
-    tslib: "npm:2.8.1"
-  peerDependencies:
-    "@nestjs/common": ^10.0.0
-    "@nestjs/core": ^10.0.0
-    "@nestjs/microservices": ^10.0.0
-    "@nestjs/platform-express": ^10.0.0
-  peerDependenciesMeta:
-    "@nestjs/microservices":
-      optional: true
-    "@nestjs/platform-express":
-      optional: true
-  checksum: 10c0/6d6b76791677bf6b0ae6c82f2a4b43fda489169fde7858037dd3483cc17b8885d353e9b7c51f5736cad86526afc2c2ebd0b6a1e88f5daa0be87a1546f4a6e511
   languageName: node
   linkType: hard
 
@@ -6056,10 +5946,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/validator@npm:^13.11.8":
-  version: 13.12.1
-  resolution: "@types/validator@npm:13.12.1"
-  checksum: 10c0/473b12e287f569e08741c24d4d91663e740ec6264032eeb311c21c8f00dfa274c6fe5af9190ffe1b4b527e95a1bb31c81598682d5dbd76e1604f898bc19adc2b
+"@types/validator@npm:^13.15.3":
+  version: 13.15.11
+  resolution: "@types/validator@npm:13.15.11"
+  checksum: 10c0/1f97a03a102a06bdf82ab46711334c393e6e09653ff52dedca07d63e8af1d4db6e93ea0cba7fcac82a8998a4c112587628a05588b59697aef5f717a6f3bab1d5
   languageName: node
   linkType: hard
 
@@ -8070,14 +7960,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"class-validator@npm:0.14.1, class-validator@npm:^0.14.0":
-  version: 0.14.1
-  resolution: "class-validator@npm:0.14.1"
+"class-validator@npm:0.15.1":
+  version: 0.15.1
+  resolution: "class-validator@npm:0.15.1"
   dependencies:
-    "@types/validator": "npm:^13.11.8"
-    libphonenumber-js: "npm:^1.10.53"
-    validator: "npm:^13.9.0"
-  checksum: 10c0/946e914e47548b5081449c720ea6a4877bac63dc960e14fca4b990b56e64efe3802d12f07ec22d6420c290245b72ea2d646939239f2a3b597794e6c4c2a4f2ae
+    "@types/validator": "npm:^13.15.3"
+    libphonenumber-js: "npm:^1.11.1"
+    validator: "npm:^13.15.22"
+  checksum: 10c0/bc030e0118d79a5fc2d053dfd4c7475092dd159222eafe946c2b01d7ff22a0a8075c8713a96239a3db536ff2a18e18d791c3a6bfabd66dbac077f7d3fd950402
   languageName: node
   linkType: hard
 
@@ -12128,10 +12018,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"libphonenumber-js@npm:^1.10.53":
-  version: 1.11.8
-  resolution: "libphonenumber-js@npm:1.11.8"
-  checksum: 10c0/6128c25429b4d01dd60d668084d6015cf56f798e464ad625e0abe28cf3d52f046966f0c6bd21295ba154170416e85ab674f436f7b0cc132bf82cfe16beab230c
+"libphonenumber-js@npm:^1.11.1":
+  version: 1.13.18
+  resolution: "libphonenumber-js@npm:1.13.18"
+  checksum: 10c0/61e1736b6146f5b888157b258e3270898b668a3ce99802bba560542820a3b5cbd53ac305c9031b4ed5f17b39d3b1f74f735b0bbceb05c96a85e4fbac15189074
   languageName: node
   linkType: hard
 
@@ -16392,10 +16282,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"validator@npm:13.12.0, validator@npm:^13.9.0":
+"validator@npm:13.12.0":
   version: 13.12.0
   resolution: "validator@npm:13.12.0"
   checksum: 10c0/21d48a7947c9e8498790550f56cd7971e0e3d724c73388226b109c1bac2728f4f88caddfc2f7ed4b076f9b0d004316263ac786a17e9c4edf075741200718cd32
+  languageName: node
+  linkType: hard
+
+"validator@npm:^13.15.22":
+  version: 13.15.35
+  resolution: "validator@npm:13.15.35"
+  checksum: 10c0/1958ebcad578128d154853a2b9bf5b95e7738dcc7d1d065e50a969812272312ec379dcaf375b9d7545e04a71de6755f60f5a4b49c1405737a9c80e11da297eef
   languageName: node
   linkType: hard
 

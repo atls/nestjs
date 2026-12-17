@@ -4,6 +4,7 @@ package test;
 
 service TestService {
   rpc TestValidation (ExecTestRequest) returns (ExecTestResponse) {}
+  rpc TestFilter (ExecTestRequest) returns (ExecTestResponse) {}
 }
 
 message TestChild {
