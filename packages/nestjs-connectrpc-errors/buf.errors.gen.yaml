@@ -1,0 +1,17 @@
+version: v2
+clean: true
+inputs:
+  - tarball: https://codeload.github.com/atls/protobuf/tar.gz/a77eab5b1821c67867f2752bbaf356858f296b01
+    compression: gzip
+    strip_components: 1
+    subdir: packages/protobuf-rpc
+    paths:
+      - tech/atls/rpc/v1alpha1/localized-message.proto
+      - tech/atls/rpc/v1alpha1/logical-error.proto
+      - tech/atls/rpc/v1alpha1/validation-error.proto
+plugins:
+  - local: protoc-gen-es
+    out: src/gen
+    opt:
+      - target=ts
+      - import_extension=js

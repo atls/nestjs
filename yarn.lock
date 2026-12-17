@@ -253,32 +253,28 @@ __metadata:
     "@atls/guard-clause": "npm:0.0.1"
     "@atls/nestjs-connectrpc": "workspace:*"
     "@atls/nestjs-validation": "workspace:*"
-    "@atls/protobuf-rpc": "npm:0.0.5"
-    "@atls/protoc-gen-interfaces": "npm:0.0.7"
-    "@bufbuild/buf": "npm:1.51.0"
-    "@bufbuild/protobuf": "npm:1.10.0"
-    "@bufbuild/protoc-gen-es": "npm:1.10.0"
-    "@connectrpc/connect": "npm:1.6.1"
-    "@connectrpc/connect-node": "npm:1.6.1"
-    "@connectrpc/protoc-gen-connect-es": "npm:1.6.1"
-    "@nestjs/common": "npm:11.2.7"
-    "@nestjs/core": "npm:11.2.7"
-    "@nestjs/microservices": "npm:11.2.7"
-    "@nestjs/platform-express": "npm:11.2.7"
-    "@nestjs/testing": "npm:11.2.7"
+    "@bufbuild/buf": "npm:1.76.0"
+    "@bufbuild/protobuf": "npm:2.17.0"
+    "@bufbuild/protoc-gen-es": "npm:2.17.0"
+    "@connectrpc/connect": "npm:2.4.1"
+    "@connectrpc/connect-node": "npm:2.4.1"
+    "@nestjs/common": "npm:12.7.2"
+    "@nestjs/core": "npm:12.7.2"
+    "@nestjs/microservices": "npm:12.7.2"
+    "@nestjs/platform-express": "npm:12.7.2"
+    "@nestjs/testing": "npm:12.7.2"
     "@types/node": "npm:24.19.1"
     class-transformer: "npm:0.5.1"
     class-validator: "npm:0.14.1"
-    get-port: "npm:7.1.0"
-    reflect-metadata: "npm:^0.2.2"
+    reflect-metadata: "npm:0.2.2"
     rxjs: "npm:7.8.1"
   peerDependencies:
     "@atls/nestjs-validation": "workspace:*"
-    "@bufbuild/protobuf": ^1
-    "@connectrpc/connect": ^1
-    "@nestjs/common": ^10 || ^11
-    "@nestjs/core": ^10 || ^11
-    "@nestjs/microservices": ^10 || ^11
+    "@bufbuild/protobuf": ^2.17.0
+    "@connectrpc/connect": ^2.4.1
+    "@nestjs/common": ^12
+    "@nestjs/core": ^12
+    "@nestjs/microservices": ^12
     class-transformer: ^0.5
     class-validator: ^0.14
     reflect-metadata: ^0.2
@@ -290,24 +286,24 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@atls/nestjs-connectrpc@workspace:packages/nestjs-connectrpc"
   dependencies:
-    "@bufbuild/protobuf": "npm:1.10.0"
-    "@connectrpc/connect": "npm:1.6.1"
-    "@connectrpc/connect-node": "npm:1.6.1"
-    "@nestjs/common": "npm:11.2.7"
-    "@nestjs/core": "npm:11.2.7"
-    "@nestjs/microservices": "npm:11.2.7"
-    "@nestjs/platform-express": "npm:11.2.7"
+    "@bufbuild/protobuf": "npm:2.17.0"
+    "@connectrpc/connect": "npm:2.4.1"
+    "@connectrpc/connect-node": "npm:2.4.1"
+    "@nestjs/common": "npm:12.7.2"
+    "@nestjs/core": "npm:12.7.2"
+    "@nestjs/microservices": "npm:12.7.2"
+    "@nestjs/platform-express": "npm:12.7.2"
     "@types/node": "npm:24.19.1"
     reflect-metadata: "npm:0.2.2"
     rxjs: "npm:7.8.1"
   peerDependencies:
-    "@bufbuild/protobuf": ^1
-    "@connectrpc/connect": ^1
-    "@connectrpc/connect-node": ^1
-    "@nestjs/common": ^10 || ^11
-    "@nestjs/core": ^10 || ^11
-    "@nestjs/microservices": ^10 || ^11
-    "@nestjs/platform-express": ^10 || ^11
+    "@bufbuild/protobuf": ^2.17.0
+    "@connectrpc/connect": ^2.4.1
+    "@connectrpc/connect-node": ^2.4.1
+    "@nestjs/common": ^12
+    "@nestjs/core": ^12
+    "@nestjs/microservices": ^12
+    "@nestjs/platform-express": ^12
     reflect-metadata: ^0.2
     rxjs: ^7
   languageName: unknown
@@ -984,31 +980,6 @@ __metadata:
     rxjs: ^7
   languageName: unknown
   linkType: soft
-
-"@atls/protobuf-rpc@npm:0.0.5":
-  version: 0.0.5
-  resolution: "@atls/protobuf-rpc@npm:0.0.5"
-  peerDependencies:
-    "@bufbuild/protobuf": "*"
-  checksum: 10c0/2bdaa44ac10936864b157106e851f9233db0469719c7694e9239ebca09fdb4f724108845b27cbff0506a84db9715ae6bdc9a831a15c3058f271b014883c731cd
-  languageName: node
-  linkType: hard
-
-"@atls/protoc-gen-interfaces@npm:0.0.7":
-  version: 0.0.7
-  resolution: "@atls/protoc-gen-interfaces@npm:0.0.7"
-  dependencies:
-    "@bufbuild/protoplugin": "npm:^1.3.1"
-  peerDependencies:
-    "@bufbuild/protobuf": ^1
-  peerDependenciesMeta:
-    "@bufbuild/protobuf":
-      optional: true
-  bin:
-    protoc-gen-interfaces: bin/protoc-gen-interfaces
-  checksum: 10c0/02280e50d374d85b51cec2d5fe77ec1a0f1207e4341d8662c4feb935060c327b4d198de1497cd0dce69831105af7127e92467c1d74a4e19a5ea4b04a41e19add
-  languageName: node
-  linkType: hard
 
 "@atls/raijin@npm:latest":
   version: 2.1.0
@@ -2527,66 +2498,66 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bufbuild/buf-darwin-arm64@npm:1.51.0":
-  version: 1.51.0
-  resolution: "@bufbuild/buf-darwin-arm64@npm:1.51.0"
+"@bufbuild/buf-darwin-arm64@npm:1.76.0":
+  version: 1.76.0
+  resolution: "@bufbuild/buf-darwin-arm64@npm:1.76.0"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@bufbuild/buf-darwin-x64@npm:1.51.0":
-  version: 1.51.0
-  resolution: "@bufbuild/buf-darwin-x64@npm:1.51.0"
+"@bufbuild/buf-darwin-x64@npm:1.76.0":
+  version: 1.76.0
+  resolution: "@bufbuild/buf-darwin-x64@npm:1.76.0"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@bufbuild/buf-linux-aarch64@npm:1.51.0":
-  version: 1.51.0
-  resolution: "@bufbuild/buf-linux-aarch64@npm:1.51.0"
+"@bufbuild/buf-linux-aarch64@npm:1.76.0":
+  version: 1.76.0
+  resolution: "@bufbuild/buf-linux-aarch64@npm:1.76.0"
   conditions: os=linux & cpu=arm64
   languageName: node
   linkType: hard
 
-"@bufbuild/buf-linux-armv7@npm:1.51.0":
-  version: 1.51.0
-  resolution: "@bufbuild/buf-linux-armv7@npm:1.51.0"
+"@bufbuild/buf-linux-armv7@npm:1.76.0":
+  version: 1.76.0
+  resolution: "@bufbuild/buf-linux-armv7@npm:1.76.0"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@bufbuild/buf-linux-x64@npm:1.51.0":
-  version: 1.51.0
-  resolution: "@bufbuild/buf-linux-x64@npm:1.51.0"
+"@bufbuild/buf-linux-x64@npm:1.76.0":
+  version: 1.76.0
+  resolution: "@bufbuild/buf-linux-x64@npm:1.76.0"
   conditions: os=linux & cpu=x64
   languageName: node
   linkType: hard
 
-"@bufbuild/buf-win32-arm64@npm:1.51.0":
-  version: 1.51.0
-  resolution: "@bufbuild/buf-win32-arm64@npm:1.51.0"
+"@bufbuild/buf-win32-arm64@npm:1.76.0":
+  version: 1.76.0
+  resolution: "@bufbuild/buf-win32-arm64@npm:1.76.0"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@bufbuild/buf-win32-x64@npm:1.51.0":
-  version: 1.51.0
-  resolution: "@bufbuild/buf-win32-x64@npm:1.51.0"
+"@bufbuild/buf-win32-x64@npm:1.76.0":
+  version: 1.76.0
+  resolution: "@bufbuild/buf-win32-x64@npm:1.76.0"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@bufbuild/buf@npm:1.51.0":
-  version: 1.51.0
-  resolution: "@bufbuild/buf@npm:1.51.0"
+"@bufbuild/buf@npm:1.76.0":
+  version: 1.76.0
+  resolution: "@bufbuild/buf@npm:1.76.0"
   dependencies:
-    "@bufbuild/buf-darwin-arm64": "npm:1.51.0"
-    "@bufbuild/buf-darwin-x64": "npm:1.51.0"
-    "@bufbuild/buf-linux-aarch64": "npm:1.51.0"
-    "@bufbuild/buf-linux-armv7": "npm:1.51.0"
-    "@bufbuild/buf-linux-x64": "npm:1.51.0"
-    "@bufbuild/buf-win32-arm64": "npm:1.51.0"
-    "@bufbuild/buf-win32-x64": "npm:1.51.0"
+    "@bufbuild/buf-darwin-arm64": "npm:1.76.0"
+    "@bufbuild/buf-darwin-x64": "npm:1.76.0"
+    "@bufbuild/buf-linux-aarch64": "npm:1.76.0"
+    "@bufbuild/buf-linux-armv7": "npm:1.76.0"
+    "@bufbuild/buf-linux-x64": "npm:1.76.0"
+    "@bufbuild/buf-win32-arm64": "npm:1.76.0"
+    "@bufbuild/buf-win32-x64": "npm:1.76.0"
   dependenciesMeta:
     "@bufbuild/buf-darwin-arm64":
       optional: true
@@ -2606,14 +2577,14 @@ __metadata:
     buf: bin/buf
     protoc-gen-buf-breaking: bin/protoc-gen-buf-breaking
     protoc-gen-buf-lint: bin/protoc-gen-buf-lint
-  checksum: 10c0/668b2ca3dbba2e42d85cc6f072ad0fc602ae78f32ec48c38a94909795e79901d7d1bab37366c06dc88d857c53f35cc882880dfabe4e88e16bf63c47e13629b8f
+  checksum: 10c0/a83c9865459efad54be674f50530c173579d04caa2384338921aacf44e9df1d9c5b2b7df3a3a4e1ba5d9f006f348c2f74ac39383269a1b8c1673ddc051c3b2b7
   languageName: node
   linkType: hard
 
-"@bufbuild/protobuf@npm:1.10.0, @bufbuild/protobuf@npm:^1.10.0":
-  version: 1.10.0
-  resolution: "@bufbuild/protobuf@npm:1.10.0"
-  checksum: 10c0/5487b9c2e63846d0e3bde4d025cc77ae44a22166a5d6c184df0da5581e1ab6d66dd115af0ccad814576dcd011bb1b93989fb0ac1eb4ae452979bb8b186693ba0
+"@bufbuild/protobuf@npm:2.17.0":
+  version: 2.17.0
+  resolution: "@bufbuild/protobuf@npm:2.17.0"
+  checksum: 10c0/29140e179408e9ed8601843f6c423658bd130e5cc2e4da470b7a305e4500054872f6f5f62884dc8a1652e85beed19bd5ba6d9482c323e773db84a6c26c183957
   languageName: node
   linkType: hard
 
@@ -2624,72 +2595,50 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bufbuild/protoc-gen-es@npm:1.10.0":
-  version: 1.10.0
-  resolution: "@bufbuild/protoc-gen-es@npm:1.10.0"
+"@bufbuild/protoc-gen-es@npm:2.17.0":
+  version: 2.17.0
+  resolution: "@bufbuild/protoc-gen-es@npm:2.17.0"
   dependencies:
-    "@bufbuild/protobuf": "npm:^1.10.0"
-    "@bufbuild/protoplugin": "npm:1.10.0"
+    "@bufbuild/protobuf": "npm:2.17.0"
+    "@bufbuild/protoplugin": "npm:2.17.0"
   peerDependencies:
-    "@bufbuild/protobuf": 1.10.0
+    "@bufbuild/protobuf": 2.17.0
   peerDependenciesMeta:
     "@bufbuild/protobuf":
       optional: true
   bin:
     protoc-gen-es: bin/protoc-gen-es
-  checksum: 10c0/d5f53df70a6fc4d13b47ff56244318313de1a24a61aa5a7dd82efc4b5baa031c6bf1aface6a3f5b28a935ab5802de28fbe5c8bbc4d16d7d245fb4918cfe263df
+  checksum: 10c0/1ed1a81b7282d5da2b79c75daed6a2a61852125ae09b828ca68f2900d6dedef8d24c06b42e8550a1398d84f13fd37e600dcbc78d7134b96e194895614fc41e37
   languageName: node
   linkType: hard
 
-"@bufbuild/protoplugin@npm:1.10.0, @bufbuild/protoplugin@npm:^1.10.0, @bufbuild/protoplugin@npm:^1.3.1":
-  version: 1.10.0
-  resolution: "@bufbuild/protoplugin@npm:1.10.0"
+"@bufbuild/protoplugin@npm:2.17.0":
+  version: 2.17.0
+  resolution: "@bufbuild/protoplugin@npm:2.17.0"
   dependencies:
-    "@bufbuild/protobuf": "npm:1.10.0"
-    "@typescript/vfs": "npm:^1.4.0"
-    typescript: "npm:4.5.2"
-  checksum: 10c0/8080e75d3c2b122f763ea4b1f039c40d7ea9a5e9054c3b3c55cabe4d2949eb18b6ebb45fcc23d2463a3ea22dfaeda8c91e82cac700a957ca75cf002f231f3d43
+    "@bufbuild/protobuf": "npm:2.17.0"
+    "@typescript/vfs": "npm:^1.6.2"
+    typescript: "npm:5.4.5"
+  checksum: 10c0/b21f05f42afbe2fe6f3ad1a5b91707d4b10506901541102c1a7e17ea5a940bcfda8398a0984553cd5fc11e6eefebfbc30ee3e51280e672457bfc603f80be84e3
   languageName: node
   linkType: hard
 
-"@connectrpc/connect-node@npm:1.6.1":
-  version: 1.6.1
-  resolution: "@connectrpc/connect-node@npm:1.6.1"
-  dependencies:
-    undici: "npm:^5.28.4"
+"@connectrpc/connect-node@npm:2.4.1":
+  version: 2.4.1
+  resolution: "@connectrpc/connect-node@npm:2.4.1"
   peerDependencies:
-    "@bufbuild/protobuf": ^1.10.0
-    "@connectrpc/connect": 1.6.1
-  checksum: 10c0/9891bbbe5ec155d16141e378c120dd6d4c47e1517656d4676aca762d70426a9eb3d9ec92595a7cfc4f5cbe40ff5be572d0c3d9010058107854e7f62ee05fb46e
+    "@bufbuild/protobuf": ^2.7.0
+    "@connectrpc/connect": 2.4.1
+  checksum: 10c0/b403881f5c574021156de7a73796d9f29d193c8cf9343666d948667b25d8cdf4d007307a7029c845b56bc1f45f533d6493846cec83c099adad0890133892ede4
   languageName: node
   linkType: hard
 
-"@connectrpc/connect@npm:1.6.1":
-  version: 1.6.1
-  resolution: "@connectrpc/connect@npm:1.6.1"
+"@connectrpc/connect@npm:2.4.1":
+  version: 2.4.1
+  resolution: "@connectrpc/connect@npm:2.4.1"
   peerDependencies:
-    "@bufbuild/protobuf": ^1.10.0
-  checksum: 10c0/35c6fd3e33c3a1ff9dce230b059ecd7991ef0dc60c16fb898e5c46b930a01077ac0b34d53d6742cc8ed079f20f8eacc7c77a8620aeec9efaf68950494f387011
-  languageName: node
-  linkType: hard
-
-"@connectrpc/protoc-gen-connect-es@npm:1.6.1":
-  version: 1.6.1
-  resolution: "@connectrpc/protoc-gen-connect-es@npm:1.6.1"
-  dependencies:
-    "@bufbuild/protobuf": "npm:^1.10.0"
-    "@bufbuild/protoplugin": "npm:^1.10.0"
-  peerDependencies:
-    "@bufbuild/protoc-gen-es": ^1.10.0
-    "@connectrpc/connect": 1.6.1
-  peerDependenciesMeta:
-    "@bufbuild/protoc-gen-es":
-      optional: true
-    "@connectrpc/connect":
-      optional: true
-  bin:
-    protoc-gen-connect-es: bin/protoc-gen-connect-es
-  checksum: 10c0/afec7c0dda15f6a07d09dc3444564e76bd88cf698127c6a5d7e032fc081b51ab25dca35e87c8b4eacbabf24fdfd14ea181b1183660ba8fc22f87a7d9aa4b305e
+    "@bufbuild/protobuf": ^2.7.0
+  checksum: 10c0/0fb6e45ce236d2291779caeef460ad93a4063c3e72120211b82bf9bfbc617e1d57d251cff3dae7763b1a68775f12bfa3533ba894cfe3ee1d820c008f724781c1
   languageName: node
   linkType: hard
 
@@ -3799,6 +3748,30 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@nestjs/common@npm:12.7.2":
+  version: 12.7.2
+  resolution: "@nestjs/common@npm:12.7.2"
+  dependencies:
+    "@standard-schema/spec": "npm:1.1.0"
+    file-type: "npm:22.3.0"
+    iterare: "npm:1.2.1"
+    load-esm: "npm:1.0.3"
+    tslib: "npm:2.9.1"
+    uid: "npm:2.0.2"
+  peerDependencies:
+    class-transformer: ">=0.4.1"
+    class-validator: ">=0.13.2"
+    reflect-metadata: ^0.1.12 || ^0.2.0
+    rxjs: ^7.1.0
+  peerDependenciesMeta:
+    class-transformer:
+      optional: true
+    class-validator:
+      optional: true
+  checksum: 10c0/e59831b2002cb465e00a8dc524f47e91fb18a26315be5782e70b3a8407881c57e6394f0c3f4ca3d27152f1d0b947c4d33fb1f131454ea2ad65ae408e41c48b46
+  languageName: node
+  linkType: hard
+
 "@nestjs/common@npm:^10.0.5":
   version: 10.4.3
   resolution: "@nestjs/common@npm:10.4.3"
@@ -3982,6 +3955,34 @@ __metadata:
     "@nestjs/websockets":
       optional: true
   checksum: 10c0/72d817a88410449908129fa5fb817fc490b03d23182ceb79c8742dc9b485f5606095257a8118dbf9f135108df505cf0155c08205b8b9d8f55f8482b60f8b9a5a
+  languageName: node
+  linkType: hard
+
+"@nestjs/core@npm:12.7.2":
+  version: 12.7.2
+  resolution: "@nestjs/core@npm:12.7.2"
+  dependencies:
+    "@standard-schema/spec": "npm:1.1.0"
+    fast-safe-stringify: "npm:2.1.1"
+    iterare: "npm:1.2.1"
+    path-to-regexp: "npm:8.4.2"
+    tslib: "npm:2.9.1"
+    uid: "npm:2.0.2"
+  peerDependencies:
+    "@nestjs/common": ^12.0.0
+    "@nestjs/microservices": ^12.0.0
+    "@nestjs/platform-express": ^12.0.0
+    "@nestjs/websockets": ^12.0.0
+    reflect-metadata: ^0.1.12 || ^0.2.0
+    rxjs: ^7.1.0
+  peerDependenciesMeta:
+    "@nestjs/microservices":
+      optional: true
+    "@nestjs/platform-express":
+      optional: true
+    "@nestjs/websockets":
+      optional: true
+  checksum: 10c0/18c12bc378369767e1c099c5b20bf37df64a3f52488caa5884475167b47b1f0f232e983c6ac8830d0001d5443779150938fbf5b6105c073d3660cb893127d92b
   languageName: node
   linkType: hard
 
@@ -4324,6 +4325,49 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@nestjs/microservices@npm:12.7.2":
+  version: 12.7.2
+  resolution: "@nestjs/microservices@npm:12.7.2"
+  dependencies:
+    iterare: "npm:1.2.1"
+    tslib: "npm:2.9.1"
+  peerDependencies:
+    "@grpc/grpc-js": "*"
+    "@nats-io/transport-node": "*"
+    "@nestjs/common": ^12.0.0
+    "@nestjs/core": ^12.0.0
+    "@nestjs/websockets": ^12.0.0
+    amqp-connection-manager: "*"
+    amqplib: "*"
+    cache-manager: "*"
+    ioredis: "*"
+    kafkajs: "*"
+    mqtt: "*"
+    reflect-metadata: ^0.1.12 || ^0.2.0
+    rxjs: ^7.1.0
+  peerDependenciesMeta:
+    "@grpc/grpc-js":
+      optional: true
+    "@nats-io/transport-node":
+      optional: true
+    "@nestjs/websockets":
+      optional: true
+    amqp-connection-manager:
+      optional: true
+    amqplib:
+      optional: true
+    cache-manager:
+      optional: true
+    ioredis:
+      optional: true
+    kafkajs:
+      optional: true
+    mqtt:
+      optional: true
+  checksum: 10c0/1573543f804f382627553f0975a722b82898c7545b1608cfe57b711f1a09286bfd0c1ac407451e5cb6adfcce958eec99e53ed78a3e49193193e42a04668c4137
+  languageName: node
+  linkType: hard
+
 "@nestjs/platform-express@npm:*":
   version: 10.4.1
   resolution: "@nestjs/platform-express@npm:10.4.1"
@@ -4353,22 +4397,6 @@ __metadata:
     "@nestjs/common": ^11.0.0
     "@nestjs/core": ^11.0.0
   checksum: 10c0/81c14e49fd00fbbd8fc20250851b574a1c22a5d2af025c23655b295f013b2a6ebc166f4845bc89b765b7968f0727731bcd99fa9e7ff7b50265e282ddf8953fc0
-  languageName: node
-  linkType: hard
-
-"@nestjs/platform-express@npm:11.2.7":
-  version: 11.2.7
-  resolution: "@nestjs/platform-express@npm:11.2.7"
-  dependencies:
-    cors: "npm:2.8.6"
-    express: "npm:5.2.1"
-    multer: "npm:2.4.0"
-    path-to-regexp: "npm:8.4.2"
-    tslib: "npm:2.8.1"
-  peerDependencies:
-    "@nestjs/common": ^11.0.0
-    "@nestjs/core": ^11.0.0
-  checksum: 10c0/9223ad3d928531cc7b6d0c752e146a89b3e78651c6a472abb2f777849784da8f6312eef0255202d40c54dcab6dec6bc841b6f63a6f73492acf9fdcc301501756
   languageName: node
   linkType: hard
 
@@ -4402,6 +4430,23 @@ __metadata:
     "@nestjs/core": ^12.0.0
     rxjs: ^7.1.0
   checksum: 10c0/e447aa9a42128e52c81fd3587ff2f3de3d8e6cf13ba83b4a1f88057a2ca35925156364540b0dedc1255811b239796632e31153fe53d95ba88b0bb9433408eaf2
+  languageName: node
+  linkType: hard
+
+"@nestjs/platform-express@npm:12.7.2":
+  version: 12.7.2
+  resolution: "@nestjs/platform-express@npm:12.7.2"
+  dependencies:
+    cors: "npm:2.8.6"
+    express: "npm:5.3.0"
+    multer: "npm:2.5.0"
+    path-to-regexp: "npm:8.4.2"
+    tslib: "npm:2.9.1"
+  peerDependencies:
+    "@nestjs/common": ^12.0.0
+    "@nestjs/core": ^12.0.0
+    rxjs: ^7.1.0
+  checksum: 10c0/89730c571430262a8ebbddfed0abdb1c46b90244e0080bc87b3780c7866accf4ee4794f37236e2c6a3287fda78c2681fd98bf4f44d1a59743c76d09caa2e079f
   languageName: node
   linkType: hard
 
@@ -4516,6 +4561,25 @@ __metadata:
     "@nestjs/platform-express":
       optional: true
   checksum: 10c0/9773757f461a7fda6b5faf6093224a35447c918f1e75fe015de3bc40a83e1ef27cc75290c29d13f1f605d9bb9bb8d5179ffc384a4fbd45c88cca4ca14837f5c2
+  languageName: node
+  linkType: hard
+
+"@nestjs/testing@npm:12.7.2":
+  version: 12.7.2
+  resolution: "@nestjs/testing@npm:12.7.2"
+  dependencies:
+    tslib: "npm:2.9.1"
+  peerDependencies:
+    "@nestjs/common": ^12.0.0
+    "@nestjs/core": ^12.0.0
+    "@nestjs/microservices": ^12.0.0
+    "@nestjs/platform-express": ^12.0.0
+  peerDependenciesMeta:
+    "@nestjs/microservices":
+      optional: true
+    "@nestjs/platform-express":
+      optional: true
+  checksum: 10c0/70b28c29d59c622d9f93d187476d701a9162051f92652aae807ca8583f3ec6fe83559d13bf9c9fdd8d948c2d266c12da3c501033698fbd43ed0b9ffe74f3a3c6
   languageName: node
   linkType: hard
 
@@ -6242,14 +6306,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@typescript/vfs@npm:^1.4.0":
-  version: 1.6.0
-  resolution: "@typescript/vfs@npm:1.6.0"
+"@typescript/vfs@npm:^1.6.2":
+  version: 1.6.6
+  resolution: "@typescript/vfs@npm:1.6.6"
   dependencies:
-    debug: "npm:^4.1.1"
+    debug: "npm:^4.4.3"
   peerDependencies:
     typescript: "*"
-  checksum: 10c0/35e17d92f0d4f33c4be12fc4468196788794bc2edc1a371f1023c42314f6d1e0e851f07b45732a634ef750e61e2ef8769e8ab4f6a6c511cea8da397fa87852ff
+  checksum: 10c0/e51b7024efa4bcc3a3ed88592292081bee17e104e04e480c8af818f4e5389190883b819a5858cb31adaad0e1a6d7f6eab2adc43e4bf66670c4e46cc67c298efe
   languageName: node
   linkType: hard
 
@@ -16044,16 +16108,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript@npm:4.5.2":
-  version: 4.5.2
-  resolution: "typescript@npm:4.5.2"
-  bin:
-    tsc: bin/tsc
-    tsserver: bin/tsserver
-  checksum: 10c0/8fc40b886018889ad2099cb1b477c4f0373528c9fca83860ad33e898fe19ada22568477aca91741fbeabf0402e203f0e2d6d14ed6973ad826893cc13b2dfd459
-  languageName: node
-  linkType: hard
-
 "typescript@npm:5.4.2":
   version: 5.4.2
   resolution: "typescript@npm:5.4.2"
@@ -16061,6 +16115,16 @@ __metadata:
     tsc: bin/tsc
     tsserver: bin/tsserver
   checksum: 10c0/583ff68cafb0c076695f72d61df6feee71689568179fb0d3a4834dac343df6b6ed7cf7b6f6c801fa52d43cd1d324e2f2d8ae4497b09f9e6cfe3d80a6d6c9ca52
+  languageName: node
+  linkType: hard
+
+"typescript@npm:5.4.5":
+  version: 5.4.5
+  resolution: "typescript@npm:5.4.5"
+  bin:
+    tsc: bin/tsc
+    tsserver: bin/tsserver
+  checksum: 10c0/2954022ada340fd3d6a9e2b8e534f65d57c92d5f3989a263754a78aba549f7e6529acc1921913560a4b816c46dce7df4a4d29f9f11a3dc0d4213bb76d043251e
   languageName: node
   linkType: hard
 
@@ -16074,16 +16138,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript@patch:typescript@npm%3A4.5.2#optional!builtin<compat/typescript>":
-  version: 4.5.2
-  resolution: "typescript@patch:typescript@npm%3A4.5.2#optional!builtin<compat/typescript>::version=4.5.2&hash=f1b8ea"
-  bin:
-    tsc: bin/tsc
-    tsserver: bin/tsserver
-  checksum: 10c0/826f19dba38b0c9d1e398b363d50b0c72a033c79af5fe0a22c3952c8de92e1ce3c203c5e79e1f85be67ff1e5975bc3b28ed4c7aad474eed71752fc79291644f9
-  languageName: node
-  linkType: hard
-
 "typescript@patch:typescript@npm%3A5.4.2#optional!builtin<compat/typescript>":
   version: 5.4.2
   resolution: "typescript@patch:typescript@npm%3A5.4.2#optional!builtin<compat/typescript>::version=5.4.2&hash=5adc0c"
@@ -16091,6 +16145,16 @@ __metadata:
     tsc: bin/tsc
     tsserver: bin/tsserver
   checksum: 10c0/fcf6658073d07283910d9a0e04b1d5d0ebc822c04dbb7abdd74c3151c7aa92fcddbac7d799404e358197222006ccdc4c0db219d223d2ee4ccd9e2b01333b49be
+  languageName: node
+  linkType: hard
+
+"typescript@patch:typescript@npm%3A5.4.5#optional!builtin<compat/typescript>":
+  version: 5.4.5
+  resolution: "typescript@patch:typescript@npm%3A5.4.5#optional!builtin<compat/typescript>::version=5.4.5&hash=5adc0c"
+  bin:
+    tsc: bin/tsc
+    tsserver: bin/tsserver
+  checksum: 10c0/db2ad2a16ca829f50427eeb1da155e7a45e598eec7b086d8b4e8ba44e5a235f758e606d681c66992230d3fc3b8995865e5fd0b22a2c95486d0b3200f83072ec9
   languageName: node
   linkType: hard
 

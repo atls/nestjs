@@ -2,11 +2,13 @@
 
 import type { ValidationError as ValError } from '@nestjs/common'
 
-import { ValidationError }                  from '@atls/protobuf-rpc'
-import { ValidationErrorMessage }           from '@atls/protobuf-rpc'
+import type { MessageInitShape }            from '@bufbuild/protobuf'
+
 import { Code }                             from '@connectrpc/connect'
 import { ConnectError }                     from '@connectrpc/connect'
 import { RpcException }                     from '@nestjs/microservices'
+
+import { ValidationErrorSchema }            from '../gen/tech/atls/rpc/v1alpha1/validation-error_pb.js'
 
 const traverseErrors = (
   errors: Array<ValError> = [],
@@ -25,28 +27,23 @@ const traverseErrors = (
 }
 
 export const validationExceptionFactory = (errors: Array<ValError>): RpcException => {
-  const validationErrors: Array<ValidationError> = []
+  const validationErrors: Array<MessageInitShape<typeof ValidationErrorSchema>> = []
 
   traverseErrors(errors, (error, id, property) => {
-    const messages = Object.keys(error.constraints || {}).map((constraintId) => {
-      const validationErrorMessage = new ValidationErrorMessage({
-        id: constraintId,
-        constraint: error.constraints?.[constraintId],
-      })
+    const messages = Object.keys(error.constraints || {}).map((constraintId) => ({
+      id: constraintId,
+      constraint: error.constraints?.[constraintId],
+    }))
 
-      return validationErrorMessage
-    })
-
-    validationErrors.push(
-      new ValidationError({
-        id,
-        property,
-        messages,
-      })
-    )
+    validationErrors.push({ id, property, messages })
   })
 
   return new RpcException(
-    new ConnectError('Request validation failed', Code.InvalidArgument, undefined, validationErrors)
+    new ConnectError(
+      'Request validation failed',
+      Code.InvalidArgument,
+      undefined,
+      validationErrors.map((value) => ({ desc: ValidationErrorSchema, value }))
+    )
   )
 }

@@ -500,13 +500,13 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/__virtual__/@atls-nestjs-connectrpc-virtual-7ed3216f6b/1/packages/nestjs-connectrpc/",\
         "packageDependencies": [\
           ["@atls/nestjs-connectrpc", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#workspace:packages/nestjs-connectrpc"],\
-          ["@bufbuild/protobuf", "npm:1.10.0"],\
-          ["@connectrpc/connect", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:1.6.1"],\
-          ["@connectrpc/connect-node", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:1.6.1"],\
-          ["@nestjs/common", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/core", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/microservices", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/platform-express", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
+          ["@bufbuild/protobuf", "npm:2.17.0"],\
+          ["@connectrpc/connect", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:2.4.1"],\
+          ["@connectrpc/connect-node", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:2.4.1"],\
+          ["@nestjs/common", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/core", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/microservices", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/platform-express", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
           ["@types/bufbuild__protobuf", null],\
           ["@types/connectrpc__connect", null],\
           ["@types/connectrpc__connect-node", null],\
@@ -546,13 +546,13 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./packages/nestjs-connectrpc/",\
         "packageDependencies": [\
           ["@atls/nestjs-connectrpc", "workspace:packages/nestjs-connectrpc"],\
-          ["@bufbuild/protobuf", "npm:1.10.0"],\
-          ["@connectrpc/connect", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:1.6.1"],\
-          ["@connectrpc/connect-node", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:1.6.1"],\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
-          ["@nestjs/core", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
-          ["@nestjs/microservices", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
-          ["@nestjs/platform-express", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@bufbuild/protobuf", "npm:2.17.0"],\
+          ["@connectrpc/connect", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:2.4.1"],\
+          ["@connectrpc/connect-node", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:2.4.1"],\
+          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2"],\
+          ["@nestjs/core", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2"],\
+          ["@nestjs/microservices", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2"],\
+          ["@nestjs/platform-express", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2"],\
           ["@types/node", "npm:24.19.1"],\
           ["reflect-metadata", "npm:0.2.2"],\
           ["rxjs", "npm:7.8.1"]\
@@ -569,23 +569,19 @@ const RAW_RUNTIME_STATE =
           ["@atls/nestjs-connectrpc", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#workspace:packages/nestjs-connectrpc"],\
           ["@atls/nestjs-connectrpc-errors", "workspace:packages/nestjs-connectrpc-errors"],\
           ["@atls/nestjs-validation", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#workspace:packages/nestjs-validation"],\
-          ["@atls/protobuf-rpc", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:0.0.5"],\
-          ["@atls/protoc-gen-interfaces", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:0.0.7"],\
-          ["@bufbuild/buf", "npm:1.51.0"],\
-          ["@bufbuild/protobuf", "npm:1.10.0"],\
-          ["@bufbuild/protoc-gen-es", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:1.10.0"],\
-          ["@connectrpc/connect", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:1.6.1"],\
-          ["@connectrpc/connect-node", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:1.6.1"],\
-          ["@connectrpc/protoc-gen-connect-es", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:1.6.1"],\
-          ["@nestjs/common", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/core", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/microservices", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/platform-express", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/testing", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
+          ["@bufbuild/buf", "npm:1.76.0"],\
+          ["@bufbuild/protobuf", "npm:2.17.0"],\
+          ["@bufbuild/protoc-gen-es", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:2.17.0"],\
+          ["@connectrpc/connect", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:2.4.1"],\
+          ["@connectrpc/connect-node", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:2.4.1"],\
+          ["@nestjs/common", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/core", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/microservices", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/platform-express", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/testing", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
           ["@types/node", "npm:24.19.1"],\
           ["class-transformer", "npm:0.5.1"],\
           ["class-validator", "npm:0.14.1"],\
-          ["get-port", "npm:7.1.0"],\
           ["reflect-metadata", "npm:0.2.2"],\
           ["rxjs", "npm:7.8.1"]\
         ],\
@@ -613,7 +609,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@atls/nestjs-cqrs-kafka-events", "workspace:packages/nestjs-cqrs-kafka-events"],\
           ["@atls/nestjs-kafka", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#workspace:packages/nestjs-kafka"],\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/core", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/cqrs", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.0.3"],\
           ["@types/node", "npm:24.19.1"],\
@@ -1229,7 +1225,7 @@ const RAW_RUNTIME_STATE =
           ["@grpc/grpc-js", "npm:1.12.5"],\
           ["@grpc/proto-loader", "npm:0.7.13"],\
           ["@jest/globals", "npm:29.7.0"],\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/core", "virtual:ec8981ecaea40e2febae31b46ac73d9116df8c03ad650498e32a27b7067b620948a688dd82750726a2a222ea50e5d2539eb56777a3aebd27de3e0b0824c9aa23#npm:11.2.7"],\
           ["@nestjs/microservices", "virtual:ec8981ecaea40e2febae31b46ac73d9116df8c03ad650498e32a27b7067b620948a688dd82750726a2a222ea50e5d2539eb56777a3aebd27de3e0b0824c9aa23#npm:11.2.7"],\
           ["@nestjs/testing", "virtual:ec8981ecaea40e2febae31b46ac73d9116df8c03ad650498e32a27b7067b620948a688dd82750726a2a222ea50e5d2539eb56777a3aebd27de3e0b0824c9aa23#npm:11.2.7"],\
@@ -1275,7 +1271,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@atls/logger", "npm:0.0.2"],\
           ["@atls/nestjs-kafka", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#workspace:packages/nestjs-kafka"],\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/core", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@types/nestjs__common", null],\
           ["@types/nestjs__core", null],\
@@ -1304,7 +1300,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@atls/logger", "npm:0.0.2"],\
           ["@atls/nestjs-kafka", "workspace:packages/nestjs-kafka"],\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/core", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@types/node", "npm:24.19.1"],\
           ["camelcase", "npm:8.0.0"],\
@@ -1370,7 +1366,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@atls/logger", "npm:0.0.2"],\
           ["@atls/nestjs-logger", "workspace:packages/nestjs-logger"],\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/core", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/testing", "virtual:5fdc09c7fdc30e48d390ab6ffff8ef725f2a327d08c70586e3df1d71e2657ff8df407f90899951495c83561309126b92db55566d67cf317480e9e55fd8e5b605#npm:11.2.7"],\
           ["@types/node", "npm:24.19.1"],\
@@ -1388,7 +1384,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./packages/nestjs-microservices-registry/",\
         "packageDependencies": [\
           ["@atls/nestjs-microservices-registry", "workspace:packages/nestjs-microservices-registry"],\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/core", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@types/node", "npm:24.19.1"],\
           ["fast-hash-code", "npm:2.1.0"],\
@@ -1428,7 +1424,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@atls/nestjs-mikro-orm-request-context", "workspace:packages/nestjs-mikro-orm-request-context"],\
           ["@mikro-orm/core", "virtual:972bda4d89b0d39cd3cd5312ac8da4f1e1a5df974f99421cc785768725a677c16cc0000ed540e16a9d00b9596eb0bf74c1c7754ecf068f07432d2b5bbfc968cf#npm:7.2.5"],\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/core", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@types/node", "npm:24.19.1"],\
           ["reflect-metadata", "npm:0.2.2"],\
@@ -1631,8 +1627,8 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/__virtual__/@atls-nestjs-validation-virtual-ac3eebdea7/1/packages/nestjs-validation/",\
         "packageDependencies": [\
           ["@atls/nestjs-validation", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#workspace:packages/nestjs-validation"],\
-          ["@nestjs/common", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/core", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/core", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
           ["@types/class-transformer", null],\
           ["@types/class-validator", null],\
           ["@types/nestjs__common", null],\
@@ -1674,51 +1670,6 @@ const RAW_RUNTIME_STATE =
           ["rxjs", "npm:7.8.1"]\
         ],\
         "linkType": "SOFT"\
-      }]\
-    ]],\
-    ["@atls/protobuf-rpc", [\
-      ["npm:0.0.5", {\
-        "packageLocation": "../.yarn/berry/cache/@atls-protobuf-rpc-npm-0.0.5-4ba7e0bbf3-10c0.zip/node_modules/@atls/protobuf-rpc/",\
-        "packageDependencies": [\
-          ["@atls/protobuf-rpc", "npm:0.0.5"]\
-        ],\
-        "linkType": "SOFT"\
-      }],\
-      ["virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:0.0.5", {\
-        "packageLocation": "./.yarn/__virtual__/@atls-protobuf-rpc-virtual-0cd56d28a3/2/.yarn/berry/cache/@atls-protobuf-rpc-npm-0.0.5-4ba7e0bbf3-10c0.zip/node_modules/@atls/protobuf-rpc/",\
-        "packageDependencies": [\
-          ["@atls/protobuf-rpc", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:0.0.5"],\
-          ["@bufbuild/protobuf", "npm:1.10.0"],\
-          ["@types/bufbuild__protobuf", null]\
-        ],\
-        "packagePeers": [\
-          "@bufbuild/protobuf",\
-          "@types/bufbuild__protobuf"\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
-    ["@atls/protoc-gen-interfaces", [\
-      ["npm:0.0.7", {\
-        "packageLocation": "../.yarn/berry/cache/@atls-protoc-gen-interfaces-npm-0.0.7-483227ec19-10c0.zip/node_modules/@atls/protoc-gen-interfaces/",\
-        "packageDependencies": [\
-          ["@atls/protoc-gen-interfaces", "npm:0.0.7"]\
-        ],\
-        "linkType": "SOFT"\
-      }],\
-      ["virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:0.0.7", {\
-        "packageLocation": "./.yarn/__virtual__/@atls-protoc-gen-interfaces-virtual-9dfe10da1a/2/.yarn/berry/cache/@atls-protoc-gen-interfaces-npm-0.0.7-483227ec19-10c0.zip/node_modules/@atls/protoc-gen-interfaces/",\
-        "packageDependencies": [\
-          ["@atls/protoc-gen-interfaces", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:0.0.7"],\
-          ["@bufbuild/protobuf", "npm:1.10.0"],\
-          ["@bufbuild/protoplugin", "npm:1.10.0"],\
-          ["@types/bufbuild__protobuf", null]\
-        ],\
-        "packagePeers": [\
-          "@bufbuild/protobuf",\
-          "@types/bufbuild__protobuf"\
-        ],\
-        "linkType": "HARD"\
       }]\
     ]],\
     ["@atls/raijin", [\
@@ -3657,89 +3608,89 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@bufbuild/buf", [\
-      ["npm:1.51.0", {\
-        "packageLocation": "../.yarn/berry/cache/@bufbuild-buf-npm-1.51.0-eb2734a464-10c0.zip/node_modules/@bufbuild/buf/",\
+      ["npm:1.76.0", {\
+        "packageLocation": "../.yarn/berry/cache/@bufbuild-buf-npm-1.76.0-b9133b2444-10c0.zip/node_modules/@bufbuild/buf/",\
         "packageDependencies": [\
-          ["@bufbuild/buf", "npm:1.51.0"],\
-          ["@bufbuild/buf-darwin-arm64", "npm:1.51.0"],\
-          ["@bufbuild/buf-darwin-x64", "npm:1.51.0"],\
-          ["@bufbuild/buf-linux-aarch64", "npm:1.51.0"],\
-          ["@bufbuild/buf-linux-armv7", "npm:1.51.0"],\
-          ["@bufbuild/buf-linux-x64", "npm:1.51.0"],\
-          ["@bufbuild/buf-win32-arm64", "npm:1.51.0"],\
-          ["@bufbuild/buf-win32-x64", "npm:1.51.0"]\
+          ["@bufbuild/buf", "npm:1.76.0"],\
+          ["@bufbuild/buf-darwin-arm64", "npm:1.76.0"],\
+          ["@bufbuild/buf-darwin-x64", "npm:1.76.0"],\
+          ["@bufbuild/buf-linux-aarch64", "npm:1.76.0"],\
+          ["@bufbuild/buf-linux-armv7", "npm:1.76.0"],\
+          ["@bufbuild/buf-linux-x64", "npm:1.76.0"],\
+          ["@bufbuild/buf-win32-arm64", "npm:1.76.0"],\
+          ["@bufbuild/buf-win32-x64", "npm:1.76.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@bufbuild/buf-darwin-arm64", [\
-      ["npm:1.51.0", {\
-        "packageLocation": "./.yarn/unplugged/@bufbuild-buf-darwin-arm64-npm-1.51.0-1842e49a31/node_modules/@bufbuild/buf-darwin-arm64/",\
+      ["npm:1.76.0", {\
+        "packageLocation": "./.yarn/unplugged/@bufbuild-buf-darwin-arm64-npm-1.76.0-721a560a22/node_modules/@bufbuild/buf-darwin-arm64/",\
         "packageDependencies": [\
-          ["@bufbuild/buf-darwin-arm64", "npm:1.51.0"]\
+          ["@bufbuild/buf-darwin-arm64", "npm:1.76.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@bufbuild/buf-darwin-x64", [\
-      ["npm:1.51.0", {\
-        "packageLocation": "./.yarn/unplugged/@bufbuild-buf-darwin-x64-npm-1.51.0-64061dc139/node_modules/@bufbuild/buf-darwin-x64/",\
+      ["npm:1.76.0", {\
+        "packageLocation": "./.yarn/unplugged/@bufbuild-buf-darwin-x64-npm-1.76.0-d44b27e841/node_modules/@bufbuild/buf-darwin-x64/",\
         "packageDependencies": [\
-          ["@bufbuild/buf-darwin-x64", "npm:1.51.0"]\
+          ["@bufbuild/buf-darwin-x64", "npm:1.76.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@bufbuild/buf-linux-aarch64", [\
-      ["npm:1.51.0", {\
-        "packageLocation": "./.yarn/unplugged/@bufbuild-buf-linux-aarch64-npm-1.51.0-30e092c82d/node_modules/@bufbuild/buf-linux-aarch64/",\
+      ["npm:1.76.0", {\
+        "packageLocation": "./.yarn/unplugged/@bufbuild-buf-linux-aarch64-npm-1.76.0-bbdfd0b305/node_modules/@bufbuild/buf-linux-aarch64/",\
         "packageDependencies": [\
-          ["@bufbuild/buf-linux-aarch64", "npm:1.51.0"]\
+          ["@bufbuild/buf-linux-aarch64", "npm:1.76.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@bufbuild/buf-linux-armv7", [\
-      ["npm:1.51.0", {\
-        "packageLocation": "./.yarn/unplugged/@bufbuild-buf-linux-armv7-npm-1.51.0-1fc239c8f3/node_modules/@bufbuild/buf-linux-armv7/",\
+      ["npm:1.76.0", {\
+        "packageLocation": "./.yarn/unplugged/@bufbuild-buf-linux-armv7-npm-1.76.0-b5e3e35990/node_modules/@bufbuild/buf-linux-armv7/",\
         "packageDependencies": [\
-          ["@bufbuild/buf-linux-armv7", "npm:1.51.0"]\
+          ["@bufbuild/buf-linux-armv7", "npm:1.76.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@bufbuild/buf-linux-x64", [\
-      ["npm:1.51.0", {\
-        "packageLocation": "./.yarn/unplugged/@bufbuild-buf-linux-x64-npm-1.51.0-ebeaa359ac/node_modules/@bufbuild/buf-linux-x64/",\
+      ["npm:1.76.0", {\
+        "packageLocation": "./.yarn/unplugged/@bufbuild-buf-linux-x64-npm-1.76.0-4c142c7999/node_modules/@bufbuild/buf-linux-x64/",\
         "packageDependencies": [\
-          ["@bufbuild/buf-linux-x64", "npm:1.51.0"]\
+          ["@bufbuild/buf-linux-x64", "npm:1.76.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@bufbuild/buf-win32-arm64", [\
-      ["npm:1.51.0", {\
-        "packageLocation": "./.yarn/unplugged/@bufbuild-buf-win32-arm64-npm-1.51.0-1b9299bbf1/node_modules/@bufbuild/buf-win32-arm64/",\
+      ["npm:1.76.0", {\
+        "packageLocation": "./.yarn/unplugged/@bufbuild-buf-win32-arm64-npm-1.76.0-f7969541d7/node_modules/@bufbuild/buf-win32-arm64/",\
         "packageDependencies": [\
-          ["@bufbuild/buf-win32-arm64", "npm:1.51.0"]\
+          ["@bufbuild/buf-win32-arm64", "npm:1.76.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@bufbuild/buf-win32-x64", [\
-      ["npm:1.51.0", {\
-        "packageLocation": "./.yarn/unplugged/@bufbuild-buf-win32-x64-npm-1.51.0-5f129734d7/node_modules/@bufbuild/buf-win32-x64/",\
+      ["npm:1.76.0", {\
+        "packageLocation": "./.yarn/unplugged/@bufbuild-buf-win32-x64-npm-1.76.0-7837574337/node_modules/@bufbuild/buf-win32-x64/",\
         "packageDependencies": [\
-          ["@bufbuild/buf-win32-x64", "npm:1.51.0"]\
+          ["@bufbuild/buf-win32-x64", "npm:1.76.0"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@bufbuild/protobuf", [\
-      ["npm:1.10.0", {\
-        "packageLocation": "../.yarn/berry/cache/@bufbuild-protobuf-npm-1.10.0-7f066cde74-10c0.zip/node_modules/@bufbuild/protobuf/",\
+      ["npm:2.17.0", {\
+        "packageLocation": "../.yarn/berry/cache/@bufbuild-protobuf-npm-2.17.0-db86cb13ff-10c0.zip/node_modules/@bufbuild/protobuf/",\
         "packageDependencies": [\
-          ["@bufbuild/protobuf", "npm:1.10.0"]\
+          ["@bufbuild/protobuf", "npm:2.17.0"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -3752,19 +3703,19 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@bufbuild/protoc-gen-es", [\
-      ["npm:1.10.0", {\
-        "packageLocation": "./.yarn/unplugged/@bufbuild-protoc-gen-es-virtual-89217a4a68/node_modules/@bufbuild/protoc-gen-es/",\
+      ["npm:2.17.0", {\
+        "packageLocation": "./.yarn/unplugged/@bufbuild-protoc-gen-es-virtual-2fe8b38da2/node_modules/@bufbuild/protoc-gen-es/",\
         "packageDependencies": [\
-          ["@bufbuild/protoc-gen-es", "npm:1.10.0"]\
+          ["@bufbuild/protoc-gen-es", "npm:2.17.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:1.10.0", {\
-        "packageLocation": "./.yarn/unplugged/@bufbuild-protoc-gen-es-virtual-89217a4a68/node_modules/@bufbuild/protoc-gen-es/",\
+      ["virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:2.17.0", {\
+        "packageLocation": "./.yarn/unplugged/@bufbuild-protoc-gen-es-virtual-2fe8b38da2/node_modules/@bufbuild/protoc-gen-es/",\
         "packageDependencies": [\
-          ["@bufbuild/protobuf", "npm:1.10.0"],\
-          ["@bufbuild/protoc-gen-es", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:1.10.0"],\
-          ["@bufbuild/protoplugin", "npm:1.10.0"],\
+          ["@bufbuild/protobuf", "npm:2.17.0"],\
+          ["@bufbuild/protoc-gen-es", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:2.17.0"],\
+          ["@bufbuild/protoplugin", "npm:2.17.0"],\
           ["@types/bufbuild__protobuf", null]\
         ],\
         "packagePeers": [\
@@ -3775,30 +3726,30 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@bufbuild/protoplugin", [\
-      ["npm:1.10.0", {\
-        "packageLocation": "../.yarn/berry/cache/@bufbuild-protoplugin-npm-1.10.0-5a209f9089-10c0.zip/node_modules/@bufbuild/protoplugin/",\
+      ["npm:2.17.0", {\
+        "packageLocation": "../.yarn/berry/cache/@bufbuild-protoplugin-npm-2.17.0-100ecf11fa-10c0.zip/node_modules/@bufbuild/protoplugin/",\
         "packageDependencies": [\
-          ["@bufbuild/protobuf", "npm:1.10.0"],\
-          ["@bufbuild/protoplugin", "npm:1.10.0"],\
-          ["@typescript/vfs", "virtual:5a209f90895c26808a08fc159a8919bf1fed1c6c338597a213ec3c8ecdde638192da726a4dfe17b8e3d44a4f2268f96543e86819d54a25fd3e3005d1f60b6944#npm:1.6.0"],\
-          ["typescript", "patch:typescript@npm%3A4.5.2#optional!builtin<compat/typescript>::version=4.5.2&hash=f1b8ea"]\
+          ["@bufbuild/protobuf", "npm:2.17.0"],\
+          ["@bufbuild/protoplugin", "npm:2.17.0"],\
+          ["@typescript/vfs", "virtual:100ecf11fa8da81e20884325f2c36e09e118d0677e84dedcace51607bca31c6366885ef296fe9be1be068bbad18f6aa38e0cb8082803c5637eff653433e01ac9#npm:1.6.6"],\
+          ["typescript", "patch:typescript@npm%3A5.4.5#optional!builtin<compat/typescript>::version=5.4.5&hash=5adc0c"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@connectrpc/connect", [\
-      ["npm:1.6.1", {\
-        "packageLocation": "../.yarn/berry/cache/@connectrpc-connect-npm-1.6.1-d31c4e5a29-10c0.zip/node_modules/@connectrpc/connect/",\
+      ["npm:2.4.1", {\
+        "packageLocation": "../.yarn/berry/cache/@connectrpc-connect-npm-2.4.1-a79ea0cc1a-10c0.zip/node_modules/@connectrpc/connect/",\
         "packageDependencies": [\
-          ["@connectrpc/connect", "npm:1.6.1"]\
+          ["@connectrpc/connect", "npm:2.4.1"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:1.6.1", {\
-        "packageLocation": "./.yarn/__virtual__/@connectrpc-connect-virtual-5e9157bdee/2/.yarn/berry/cache/@connectrpc-connect-npm-1.6.1-d31c4e5a29-10c0.zip/node_modules/@connectrpc/connect/",\
+      ["virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:2.4.1", {\
+        "packageLocation": "./.yarn/__virtual__/@connectrpc-connect-virtual-c2c6b23a6e/2/.yarn/berry/cache/@connectrpc-connect-npm-2.4.1-a79ea0cc1a-10c0.zip/node_modules/@connectrpc/connect/",\
         "packageDependencies": [\
-          ["@bufbuild/protobuf", "npm:1.10.0"],\
-          ["@connectrpc/connect", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:1.6.1"],\
+          ["@bufbuild/protobuf", "npm:2.17.0"],\
+          ["@connectrpc/connect", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:2.4.1"],\
           ["@types/bufbuild__protobuf", null]\
         ],\
         "packagePeers": [\
@@ -3809,55 +3760,26 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@connectrpc/connect-node", [\
-      ["npm:1.6.1", {\
-        "packageLocation": "../.yarn/berry/cache/@connectrpc-connect-node-npm-1.6.1-c3083f9671-10c0.zip/node_modules/@connectrpc/connect-node/",\
+      ["npm:2.4.1", {\
+        "packageLocation": "../.yarn/berry/cache/@connectrpc-connect-node-npm-2.4.1-d08ae88d02-10c0.zip/node_modules/@connectrpc/connect-node/",\
         "packageDependencies": [\
-          ["@connectrpc/connect-node", "npm:1.6.1"]\
+          ["@connectrpc/connect-node", "npm:2.4.1"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:1.6.1", {\
-        "packageLocation": "./.yarn/__virtual__/@connectrpc-connect-node-virtual-c17e9794fb/2/.yarn/berry/cache/@connectrpc-connect-node-npm-1.6.1-c3083f9671-10c0.zip/node_modules/@connectrpc/connect-node/",\
+      ["virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:2.4.1", {\
+        "packageLocation": "./.yarn/__virtual__/@connectrpc-connect-node-virtual-9e98ddf1fe/2/.yarn/berry/cache/@connectrpc-connect-node-npm-2.4.1-d08ae88d02-10c0.zip/node_modules/@connectrpc/connect-node/",\
         "packageDependencies": [\
-          ["@bufbuild/protobuf", "npm:1.10.0"],\
-          ["@connectrpc/connect", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:1.6.1"],\
-          ["@connectrpc/connect-node", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:1.6.1"],\
+          ["@bufbuild/protobuf", "npm:2.17.0"],\
+          ["@connectrpc/connect", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:2.4.1"],\
+          ["@connectrpc/connect-node", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:2.4.1"],\
           ["@types/bufbuild__protobuf", null],\
-          ["@types/connectrpc__connect", null],\
-          ["undici", "npm:5.28.4"]\
+          ["@types/connectrpc__connect", null]\
         ],\
         "packagePeers": [\
           "@bufbuild/protobuf",\
           "@connectrpc/connect",\
           "@types/bufbuild__protobuf",\
-          "@types/connectrpc__connect"\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
-    ["@connectrpc/protoc-gen-connect-es", [\
-      ["npm:1.6.1", {\
-        "packageLocation": "./.yarn/unplugged/@connectrpc-protoc-gen-connect-es-virtual-dc0c9a5330/node_modules/@connectrpc/protoc-gen-connect-es/",\
-        "packageDependencies": [\
-          ["@connectrpc/protoc-gen-connect-es", "npm:1.6.1"]\
-        ],\
-        "linkType": "SOFT"\
-      }],\
-      ["virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:1.6.1", {\
-        "packageLocation": "./.yarn/unplugged/@connectrpc-protoc-gen-connect-es-virtual-dc0c9a5330/node_modules/@connectrpc/protoc-gen-connect-es/",\
-        "packageDependencies": [\
-          ["@bufbuild/protobuf", "npm:1.10.0"],\
-          ["@bufbuild/protoc-gen-es", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:1.10.0"],\
-          ["@bufbuild/protoplugin", "npm:1.10.0"],\
-          ["@connectrpc/connect", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:1.6.1"],\
-          ["@connectrpc/protoc-gen-connect-es", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:1.6.1"],\
-          ["@types/bufbuild__protoc-gen-es", null],\
-          ["@types/connectrpc__connect", null]\
-        ],\
-        "packagePeers": [\
-          "@bufbuild/protoc-gen-es",\
-          "@connectrpc/connect",\
-          "@types/bufbuild__protoc-gen-es",\
           "@types/connectrpc__connect"\
         ],\
         "linkType": "HARD"\
@@ -5300,6 +5222,13 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
+      ["npm:12.7.2", {\
+        "packageLocation": "../.yarn/berry/cache/@nestjs-common-npm-12.7.2-4bb9cc21e8-10c0.zip/node_modules/@nestjs/common/",\
+        "packageDependencies": [\
+          ["@nestjs/common", "npm:12.7.2"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
       ["virtual:0bc3504934a30fca5775db1c73a91864628f7965ab6dd1fddc21cd16addcd821c36580c256d09baa307a7c821a87e6afc774b3c7c84ecf4ca215862f2bb0a0f3#npm:10.4.15", {\
         "packageLocation": "./.yarn/__virtual__/@nestjs-common-virtual-62e474441d/2/.yarn/berry/cache/@nestjs-common-npm-10.4.15-6477955573-10c0.zip/node_modules/@nestjs/common/",\
         "packageDependencies": [\
@@ -5415,10 +5344,41 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7", {\
-        "packageLocation": "./.yarn/__virtual__/@nestjs-common-virtual-7c886b794e/2/.yarn/berry/cache/@nestjs-common-npm-11.2.7-35f4518911-10c0.zip/node_modules/@nestjs/common/",\
+      ["virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2", {\
+        "packageLocation": "./.yarn/__virtual__/@nestjs-common-virtual-721cfb90be/2/.yarn/berry/cache/@nestjs-common-npm-12.7.2-4bb9cc21e8-10c0.zip/node_modules/@nestjs/common/",\
         "packageDependencies": [\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2"],\
+          ["@standard-schema/spec", "npm:1.1.0"],\
+          ["@types/class-transformer", null],\
+          ["@types/class-validator", null],\
+          ["@types/reflect-metadata", null],\
+          ["@types/rxjs", null],\
+          ["class-transformer", null],\
+          ["class-validator", null],\
+          ["file-type", "npm:22.3.0"],\
+          ["iterare", "npm:1.2.1"],\
+          ["load-esm", "npm:1.0.3"],\
+          ["reflect-metadata", "npm:0.2.2"],\
+          ["rxjs", "npm:7.8.1"],\
+          ["tslib", "npm:2.9.1"],\
+          ["uid", "npm:2.0.2"]\
+        ],\
+        "packagePeers": [\
+          "@types/class-transformer",\
+          "@types/class-validator",\
+          "@types/reflect-metadata",\
+          "@types/rxjs",\
+          "class-transformer",\
+          "class-validator",\
+          "reflect-metadata",\
+          "rxjs"\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7", {\
+        "packageLocation": "./.yarn/__virtual__/@nestjs-common-virtual-3ddcd64544/2/.yarn/berry/cache/@nestjs-common-npm-11.2.7-35f4518911-10c0.zip/node_modules/@nestjs/common/",\
+        "packageDependencies": [\
+          ["@nestjs/common", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@types/class-transformer", null],\
           ["@types/class-validator", null],\
           ["@types/reflect-metadata", null],\
@@ -5473,22 +5433,23 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7", {\
-        "packageLocation": "./.yarn/__virtual__/@nestjs-common-virtual-46bfb05a4d/2/.yarn/berry/cache/@nestjs-common-npm-11.2.7-35f4518911-10c0.zip/node_modules/@nestjs/common/",\
+      ["virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2", {\
+        "packageLocation": "./.yarn/__virtual__/@nestjs-common-virtual-0f1b6d3724/2/.yarn/berry/cache/@nestjs-common-npm-12.7.2-4bb9cc21e8-10c0.zip/node_modules/@nestjs/common/",\
         "packageDependencies": [\
-          ["@nestjs/common", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@standard-schema/spec", "npm:1.1.0"],\
           ["@types/class-transformer", null],\
           ["@types/class-validator", null],\
           ["@types/reflect-metadata", null],\
           ["@types/rxjs", null],\
           ["class-transformer", "npm:0.5.1"],\
           ["class-validator", "npm:0.14.1"],\
-          ["file-type", "npm:21.3.4"],\
+          ["file-type", "npm:22.3.0"],\
           ["iterare", "npm:1.2.1"],\
           ["load-esm", "npm:1.0.3"],\
           ["reflect-metadata", "npm:0.2.2"],\
           ["rxjs", "npm:7.8.1"],\
-          ["tslib", "npm:2.8.1"],\
+          ["tslib", "npm:2.9.1"],\
           ["uid", "npm:2.0.2"]\
         ],\
         "packagePeers": [\
@@ -5732,6 +5693,13 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "../.yarn/berry/cache/@nestjs-core-npm-12.7.0-186f11174c-10c0.zip/node_modules/@nestjs/core/",\
         "packageDependencies": [\
           ["@nestjs/core", "npm:12.7.0"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["npm:12.7.2", {\
+        "packageLocation": "../.yarn/berry/cache/@nestjs-core-npm-12.7.2-e6df0b37b5-10c0.zip/node_modules/@nestjs/core/",\
+        "packageDependencies": [\
+          ["@nestjs/core", "npm:12.7.2"]\
         ],\
         "linkType": "SOFT"\
       }],\
@@ -6047,14 +6015,15 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7", {\
-        "packageLocation": "./.yarn/__virtual__/@nestjs-core-virtual-f13b372833/2/.yarn/berry/cache/@nestjs-core-npm-11.2.7-561b37ed55-10c0.zip/node_modules/@nestjs/core/",\
+      ["virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2", {\
+        "packageLocation": "./.yarn/__virtual__/@nestjs-core-virtual-778fc5282f/2/.yarn/berry/cache/@nestjs-core-npm-12.7.2-e6df0b37b5-10c0.zip/node_modules/@nestjs/core/",\
         "packageDependencies": [\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
-          ["@nestjs/core", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
-          ["@nestjs/microservices", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
-          ["@nestjs/platform-express", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2"],\
+          ["@nestjs/core", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2"],\
+          ["@nestjs/microservices", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2"],\
+          ["@nestjs/platform-express", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2"],\
           ["@nestjs/websockets", null],\
+          ["@standard-schema/spec", "npm:1.1.0"],\
           ["@types/nestjs__common", null],\
           ["@types/nestjs__microservices", null],\
           ["@types/nestjs__platform-express", null],\
@@ -6066,7 +6035,7 @@ const RAW_RUNTIME_STATE =
           ["path-to-regexp", "npm:8.4.2"],\
           ["reflect-metadata", "npm:0.2.2"],\
           ["rxjs", "npm:7.8.1"],\
-          ["tslib", "npm:2.8.1"],\
+          ["tslib", "npm:2.9.1"],\
           ["uid", "npm:2.0.2"]\
         ],\
         "packagePeers": [\
@@ -6127,7 +6096,7 @@ const RAW_RUNTIME_STATE =
       ["virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7", {\
         "packageLocation": "./.yarn/__virtual__/@nestjs-core-virtual-0d8ad22693/2/.yarn/berry/cache/@nestjs-core-npm-11.2.7-561b37ed55-10c0.zip/node_modules/@nestjs/core/",\
         "packageDependencies": [\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/core", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/microservices", null],\
           ["@nestjs/platform-express", null],\
@@ -6201,14 +6170,15 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7", {\
-        "packageLocation": "./.yarn/__virtual__/@nestjs-core-virtual-3f5c9e27c0/2/.yarn/berry/cache/@nestjs-core-npm-11.2.7-561b37ed55-10c0.zip/node_modules/@nestjs/core/",\
+      ["virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2", {\
+        "packageLocation": "./.yarn/__virtual__/@nestjs-core-virtual-09238467db/2/.yarn/berry/cache/@nestjs-core-npm-12.7.2-e6df0b37b5-10c0.zip/node_modules/@nestjs/core/",\
         "packageDependencies": [\
-          ["@nestjs/common", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/core", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/microservices", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/platform-express", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/core", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/microservices", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/platform-express", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
           ["@nestjs/websockets", null],\
+          ["@standard-schema/spec", "npm:1.1.0"],\
           ["@types/nestjs__common", null],\
           ["@types/nestjs__microservices", null],\
           ["@types/nestjs__platform-express", null],\
@@ -6220,7 +6190,7 @@ const RAW_RUNTIME_STATE =
           ["path-to-regexp", "npm:8.4.2"],\
           ["reflect-metadata", "npm:0.2.2"],\
           ["rxjs", "npm:7.8.1"],\
-          ["tslib", "npm:2.8.1"],\
+          ["tslib", "npm:2.9.1"],\
           ["uid", "npm:2.0.2"]\
         ],\
         "packagePeers": [\
@@ -6514,7 +6484,7 @@ const RAW_RUNTIME_STATE =
       ["virtual:ec8981ecaea40e2febae31b46ac73d9116df8c03ad650498e32a27b7067b620948a688dd82750726a2a222ea50e5d2539eb56777a3aebd27de3e0b0824c9aa23#npm:11.2.7", {\
         "packageLocation": "./.yarn/__virtual__/@nestjs-core-virtual-939860fb68/2/.yarn/berry/cache/@nestjs-core-npm-11.2.7-561b37ed55-10c0.zip/node_modules/@nestjs/core/",\
         "packageDependencies": [\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/core", "virtual:ec8981ecaea40e2febae31b46ac73d9116df8c03ad650498e32a27b7067b620948a688dd82750726a2a222ea50e5d2539eb56777a3aebd27de3e0b0824c9aa23#npm:11.2.7"],\
           ["@nestjs/microservices", "virtual:ec8981ecaea40e2febae31b46ac73d9116df8c03ad650498e32a27b7067b620948a688dd82750726a2a222ea50e5d2539eb56777a3aebd27de3e0b0824c9aa23#npm:11.2.7"],\
           ["@nestjs/platform-express", null],\
@@ -6645,7 +6615,7 @@ const RAW_RUNTIME_STATE =
       ["virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.0.3", {\
         "packageLocation": "./.yarn/__virtual__/@nestjs-cqrs-virtual-257fcde117/2/.yarn/berry/cache/@nestjs-cqrs-npm-11.0.3-70cfead106-10c0.zip/node_modules/@nestjs/cqrs/",\
         "packageDependencies": [\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/core", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/cqrs", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.0.3"],\
           ["@types/nestjs__common", null],\
@@ -6913,6 +6883,13 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "../.yarn/berry/cache/@nestjs-microservices-npm-12.7.0-7a878a2f77-10c0.zip/node_modules/@nestjs/microservices/",\
         "packageDependencies": [\
           ["@nestjs/microservices", "npm:12.7.0"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["npm:12.7.2", {\
+        "packageLocation": "../.yarn/berry/cache/@nestjs-microservices-npm-12.7.2-782619c7f4-10c0.zip/node_modules/@nestjs/microservices/",\
+        "packageDependencies": [\
+          ["@nestjs/microservices", "npm:12.7.2"]\
         ],\
         "linkType": "SOFT"\
       }],\
@@ -7235,14 +7212,15 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7", {\
-        "packageLocation": "./.yarn/__virtual__/@nestjs-microservices-virtual-bc572a19ae/2/.yarn/berry/cache/@nestjs-microservices-npm-11.2.7-15b030e789-10c0.zip/node_modules/@nestjs/microservices/",\
+      ["virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2", {\
+        "packageLocation": "./.yarn/__virtual__/@nestjs-microservices-virtual-e38f5ab883/2/.yarn/berry/cache/@nestjs-microservices-npm-12.7.2-782619c7f4-10c0.zip/node_modules/@nestjs/microservices/",\
         "packageDependencies": [\
           ["@grpc/grpc-js", "npm:1.14.3"],\
           ["@grpc/proto-loader", "npm:0.8.0"],\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
-          ["@nestjs/core", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
-          ["@nestjs/microservices", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nats-io/transport-node", null],\
+          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2"],\
+          ["@nestjs/core", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2"],\
+          ["@nestjs/microservices", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2"],\
           ["@nestjs/websockets", null],\
           ["@types/amqp-connection-manager", null],\
           ["@types/amqplib", null],\
@@ -7251,7 +7229,7 @@ const RAW_RUNTIME_STATE =
           ["@types/ioredis", null],\
           ["@types/kafkajs", null],\
           ["@types/mqtt", null],\
-          ["@types/nats", null],\
+          ["@types/nats-io__transport-node", null],\
           ["@types/nestjs__common", null],\
           ["@types/nestjs__core", null],\
           ["@types/nestjs__websockets", null],\
@@ -7264,12 +7242,12 @@ const RAW_RUNTIME_STATE =
           ["iterare", "npm:1.2.1"],\
           ["kafkajs", null],\
           ["mqtt", null],\
-          ["nats", null],\
           ["reflect-metadata", "npm:0.2.2"],\
           ["rxjs", "npm:7.8.1"],\
-          ["tslib", "npm:2.8.1"]\
+          ["tslib", "npm:2.9.1"]\
         ],\
         "packagePeers": [\
+          "@nats-io/transport-node",\
           "@nestjs/common",\
           "@nestjs/core",\
           "@nestjs/websockets",\
@@ -7280,7 +7258,7 @@ const RAW_RUNTIME_STATE =
           "@types/ioredis",\
           "@types/kafkajs",\
           "@types/mqtt",\
-          "@types/nats",\
+          "@types/nats-io__transport-node",\
           "@types/nestjs__common",\
           "@types/nestjs__core",\
           "@types/nestjs__websockets",\
@@ -7292,7 +7270,6 @@ const RAW_RUNTIME_STATE =
           "ioredis",\
           "kafkajs",\
           "mqtt",\
-          "nats",\
           "reflect-metadata",\
           "rxjs"\
         ],\
@@ -7362,14 +7339,15 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7", {\
-        "packageLocation": "./.yarn/__virtual__/@nestjs-microservices-virtual-95ef270d43/2/.yarn/berry/cache/@nestjs-microservices-npm-11.2.7-15b030e789-10c0.zip/node_modules/@nestjs/microservices/",\
+      ["virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2", {\
+        "packageLocation": "./.yarn/__virtual__/@nestjs-microservices-virtual-d70f025267/2/.yarn/berry/cache/@nestjs-microservices-npm-12.7.2-782619c7f4-10c0.zip/node_modules/@nestjs/microservices/",\
         "packageDependencies": [\
           ["@grpc/grpc-js", "npm:1.14.3"],\
           ["@grpc/proto-loader", "npm:0.8.0"],\
-          ["@nestjs/common", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/core", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/microservices", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
+          ["@nats-io/transport-node", null],\
+          ["@nestjs/common", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/core", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/microservices", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
           ["@nestjs/websockets", null],\
           ["@types/amqp-connection-manager", null],\
           ["@types/amqplib", null],\
@@ -7378,7 +7356,7 @@ const RAW_RUNTIME_STATE =
           ["@types/ioredis", null],\
           ["@types/kafkajs", null],\
           ["@types/mqtt", null],\
-          ["@types/nats", null],\
+          ["@types/nats-io__transport-node", null],\
           ["@types/nestjs__common", null],\
           ["@types/nestjs__core", null],\
           ["@types/nestjs__websockets", null],\
@@ -7391,12 +7369,12 @@ const RAW_RUNTIME_STATE =
           ["iterare", "npm:1.2.1"],\
           ["kafkajs", null],\
           ["mqtt", null],\
-          ["nats", null],\
           ["reflect-metadata", "npm:0.2.2"],\
           ["rxjs", "npm:7.8.1"],\
-          ["tslib", "npm:2.8.1"]\
+          ["tslib", "npm:2.9.1"]\
         ],\
         "packagePeers": [\
+          "@nats-io/transport-node",\
           "@nestjs/common",\
           "@nestjs/core",\
           "@nestjs/websockets",\
@@ -7407,7 +7385,7 @@ const RAW_RUNTIME_STATE =
           "@types/ioredis",\
           "@types/kafkajs",\
           "@types/mqtt",\
-          "@types/nats",\
+          "@types/nats-io__transport-node",\
           "@types/nestjs__common",\
           "@types/nestjs__core",\
           "@types/nestjs__websockets",\
@@ -7419,7 +7397,6 @@ const RAW_RUNTIME_STATE =
           "ioredis",\
           "kafkajs",\
           "mqtt",\
-          "nats",\
           "reflect-metadata",\
           "rxjs"\
         ],\
@@ -7493,7 +7470,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@grpc/grpc-js", "npm:1.12.5"],\
           ["@grpc/proto-loader", "npm:0.8.0"],\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/core", "virtual:ec8981ecaea40e2febae31b46ac73d9116df8c03ad650498e32a27b7067b620948a688dd82750726a2a222ea50e5d2539eb56777a3aebd27de3e0b0824c9aa23#npm:11.2.7"],\
           ["@nestjs/microservices", "virtual:ec8981ecaea40e2febae31b46ac73d9116df8c03ad650498e32a27b7067b620948a688dd82750726a2a222ea50e5d2539eb56777a3aebd27de3e0b0824c9aa23#npm:11.2.7"],\
           ["@nestjs/websockets", null],\
@@ -7632,13 +7609,6 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["npm:11.2.7", {\
-        "packageLocation": "../.yarn/berry/cache/@nestjs-platform-express-npm-11.2.7-1907da9d58-10c0.zip/node_modules/@nestjs/platform-express/",\
-        "packageDependencies": [\
-          ["@nestjs/platform-express", "npm:11.2.7"]\
-        ],\
-        "linkType": "SOFT"\
-      }],\
       ["npm:12.2.0", {\
         "packageLocation": "../.yarn/berry/cache/@nestjs-platform-express-npm-12.2.0-e90ebc0643-10c0.zip/node_modules/@nestjs/platform-express/",\
         "packageDependencies": [\
@@ -7650,6 +7620,13 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "../.yarn/berry/cache/@nestjs-platform-express-npm-12.7.0-7b28aa36ee-10c0.zip/node_modules/@nestjs/platform-express/",\
         "packageDependencies": [\
           ["@nestjs/platform-express", "npm:12.7.0"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["npm:12.7.2", {\
+        "packageLocation": "../.yarn/berry/cache/@nestjs-platform-express-npm-12.7.2-ab1a1f1889-10c0.zip/node_modules/@nestjs/platform-express/",\
+        "packageDependencies": [\
+          ["@nestjs/platform-express", "npm:12.7.2"]\
         ],\
         "linkType": "SOFT"\
       }],\
@@ -7748,7 +7725,7 @@ const RAW_RUNTIME_STATE =
       ["virtual:2f969931e5e11075c668053472270d63bc9b59ec93647e10e2e410e7726434d023a7e619aedca4e268a4cd2739c1bd3d86336c665a664930ce81d43bce6d484d#npm:10.4.1", {\
         "packageLocation": "./.yarn/__virtual__/@nestjs-platform-express-virtual-a4298957da/2/.yarn/berry/cache/@nestjs-platform-express-npm-10.4.1-76944971fd-10c0.zip/node_modules/@nestjs/platform-express/",\
         "packageDependencies": [\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/core", "virtual:ec8981ecaea40e2febae31b46ac73d9116df8c03ad650498e32a27b7067b620948a688dd82750726a2a222ea50e5d2539eb56777a3aebd27de3e0b0824c9aa23#npm:11.2.7"],\
           ["@nestjs/platform-express", "virtual:2f969931e5e11075c668053472270d63bc9b59ec93647e10e2e410e7726434d023a7e619aedca4e268a4cd2739c1bd3d86336c665a664930ce81d43bce6d484d#npm:10.4.1"],\
           ["@types/nestjs__common", null],\
@@ -7837,47 +7814,55 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7", {\
-        "packageLocation": "./.yarn/__virtual__/@nestjs-platform-express-virtual-7e9ca7f531/2/.yarn/berry/cache/@nestjs-platform-express-npm-11.2.7-1907da9d58-10c0.zip/node_modules/@nestjs/platform-express/",\
+      ["virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2", {\
+        "packageLocation": "./.yarn/__virtual__/@nestjs-platform-express-virtual-25ea5797b7/2/.yarn/berry/cache/@nestjs-platform-express-npm-12.7.2-ab1a1f1889-10c0.zip/node_modules/@nestjs/platform-express/",\
         "packageDependencies": [\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
-          ["@nestjs/core", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
-          ["@nestjs/platform-express", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2"],\
+          ["@nestjs/core", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2"],\
+          ["@nestjs/platform-express", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:12.7.2"],\
           ["@types/nestjs__common", null],\
           ["@types/nestjs__core", null],\
+          ["@types/rxjs", null],\
           ["cors", "npm:2.8.6"],\
-          ["express", "npm:5.2.1"],\
-          ["multer", "npm:2.4.0"],\
+          ["express", "npm:5.3.0"],\
+          ["multer", "npm:2.5.0"],\
           ["path-to-regexp", "npm:8.4.2"],\
-          ["tslib", "npm:2.8.1"]\
+          ["rxjs", "npm:7.8.1"],\
+          ["tslib", "npm:2.9.1"]\
         ],\
         "packagePeers": [\
           "@nestjs/common",\
           "@nestjs/core",\
           "@types/nestjs__common",\
-          "@types/nestjs__core"\
+          "@types/nestjs__core",\
+          "@types/rxjs",\
+          "rxjs"\
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7", {\
-        "packageLocation": "./.yarn/__virtual__/@nestjs-platform-express-virtual-45b60b11c7/2/.yarn/berry/cache/@nestjs-platform-express-npm-11.2.7-1907da9d58-10c0.zip/node_modules/@nestjs/platform-express/",\
+      ["virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2", {\
+        "packageLocation": "./.yarn/__virtual__/@nestjs-platform-express-virtual-26e434721b/2/.yarn/berry/cache/@nestjs-platform-express-npm-12.7.2-ab1a1f1889-10c0.zip/node_modules/@nestjs/platform-express/",\
         "packageDependencies": [\
-          ["@nestjs/common", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/core", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/platform-express", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/core", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/platform-express", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
           ["@types/nestjs__common", null],\
           ["@types/nestjs__core", null],\
+          ["@types/rxjs", null],\
           ["cors", "npm:2.8.6"],\
-          ["express", "npm:5.2.1"],\
-          ["multer", "npm:2.4.0"],\
+          ["express", "npm:5.3.0"],\
+          ["multer", "npm:2.5.0"],\
           ["path-to-regexp", "npm:8.4.2"],\
-          ["tslib", "npm:2.8.1"]\
+          ["rxjs", "npm:7.8.1"],\
+          ["tslib", "npm:2.9.1"]\
         ],\
         "packagePeers": [\
           "@nestjs/common",\
           "@nestjs/core",\
           "@types/nestjs__common",\
-          "@types/nestjs__core"\
+          "@types/nestjs__core",\
+          "@types/rxjs",\
+          "rxjs"\
         ],\
         "linkType": "HARD"\
       }],\
@@ -7910,7 +7895,7 @@ const RAW_RUNTIME_STATE =
       ["virtual:9032b9d5769e4458dc5279fb5b77d78df53fa330b7a16324ae53da7f1cac01c29c6f977ecfccb157ece8d5afdb43bf65eef5bddca3145e730e2c5b2c15872cfe#npm:10.4.1", {\
         "packageLocation": "./.yarn/__virtual__/@nestjs-platform-express-virtual-e66d5fd6ea/2/.yarn/berry/cache/@nestjs-platform-express-npm-10.4.1-76944971fd-10c0.zip/node_modules/@nestjs/platform-express/",\
         "packageDependencies": [\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/core", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/platform-express", "virtual:9032b9d5769e4458dc5279fb5b77d78df53fa330b7a16324ae53da7f1cac01c29c6f977ecfccb157ece8d5afdb43bf65eef5bddca3145e730e2c5b2c15872cfe#npm:10.4.1"],\
           ["@types/nestjs__common", null],\
@@ -8105,6 +8090,13 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
+      ["npm:12.7.2", {\
+        "packageLocation": "../.yarn/berry/cache/@nestjs-testing-npm-12.7.2-77a7ec03ef-10c0.zip/node_modules/@nestjs/testing/",\
+        "packageDependencies": [\
+          ["@nestjs/testing", "npm:12.7.2"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
       ["virtual:0bc3504934a30fca5775db1c73a91864628f7965ab6dd1fddc21cd16addcd821c36580c256d09baa307a7c821a87e6afc774b3c7c84ecf4ca215862f2bb0a0f3#npm:10.4.15", {\
         "packageLocation": "./.yarn/__virtual__/@nestjs-testing-virtual-fe2fe79c60/2/.yarn/berry/cache/@nestjs-testing-npm-10.4.15-d591a1705a-10c0.zip/node_modules/@nestjs/testing/",\
         "packageDependencies": [\
@@ -8285,7 +8277,7 @@ const RAW_RUNTIME_STATE =
       ["virtual:5fdc09c7fdc30e48d390ab6ffff8ef725f2a327d08c70586e3df1d71e2657ff8df407f90899951495c83561309126b92db55566d67cf317480e9e55fd8e5b605#npm:11.2.7", {\
         "packageLocation": "./.yarn/__virtual__/@nestjs-testing-virtual-9032b9d576/2/.yarn/berry/cache/@nestjs-testing-npm-11.2.7-028e9051d2-10c0.zip/node_modules/@nestjs/testing/",\
         "packageDependencies": [\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/core", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/microservices", null],\
           ["@nestjs/platform-express", "virtual:9032b9d5769e4458dc5279fb5b77d78df53fa330b7a16324ae53da7f1cac01c29c6f977ecfccb157ece8d5afdb43bf65eef5bddca3145e730e2c5b2c15872cfe#npm:10.4.1"],\
@@ -8357,19 +8349,19 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7", {\
-        "packageLocation": "./.yarn/__virtual__/@nestjs-testing-virtual-1e5a111f18/2/.yarn/berry/cache/@nestjs-testing-npm-11.2.7-028e9051d2-10c0.zip/node_modules/@nestjs/testing/",\
+      ["virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2", {\
+        "packageLocation": "./.yarn/__virtual__/@nestjs-testing-virtual-25d138a98a/2/.yarn/berry/cache/@nestjs-testing-npm-12.7.2-77a7ec03ef-10c0.zip/node_modules/@nestjs/testing/",\
         "packageDependencies": [\
-          ["@nestjs/common", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/core", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/microservices", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/platform-express", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
-          ["@nestjs/testing", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/core", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/microservices", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/platform-express", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
+          ["@nestjs/testing", "virtual:7c4464973bd8ce1f9c1cda98eb9c49c1dca46b75b86a927a752d6c3d7263d9b85347181d21a40d00d98627c4024f2c5e455a4894666e2307f3b2cdb59c4e7931#npm:12.7.2"],\
           ["@types/nestjs__common", null],\
           ["@types/nestjs__core", null],\
           ["@types/nestjs__microservices", null],\
           ["@types/nestjs__platform-express", null],\
-          ["tslib", "npm:2.8.1"]\
+          ["tslib", "npm:2.9.1"]\
         ],\
         "packagePeers": [\
           "@nestjs/common",\
@@ -8564,7 +8556,7 @@ const RAW_RUNTIME_STATE =
       ["virtual:ec8981ecaea40e2febae31b46ac73d9116df8c03ad650498e32a27b7067b620948a688dd82750726a2a222ea50e5d2539eb56777a3aebd27de3e0b0824c9aa23#npm:11.2.7", {\
         "packageLocation": "./.yarn/__virtual__/@nestjs-testing-virtual-2f969931e5/2/.yarn/berry/cache/@nestjs-testing-npm-11.2.7-028e9051d2-10c0.zip/node_modules/@nestjs/testing/",\
         "packageDependencies": [\
-          ["@nestjs/common", "virtual:648c68c35811325b322f076db385dc59f68f30bef81445d78151df0a3ea0d4065e47b943cf5d70cd0f1373bda966ec3fc1243f9ee65c9dabb966db8a62ec7194#npm:11.2.7"],\
+          ["@nestjs/common", "virtual:773e124e6d7d5c23e2706ffde057b7c1d13d30452fb17121aed2189489091a233a955fdd9b958f8fa713a6cdbe245c696fcd7e05eb8d3e4a938f0a00ad757325#npm:11.2.7"],\
           ["@nestjs/core", "virtual:ec8981ecaea40e2febae31b46ac73d9116df8c03ad650498e32a27b7067b620948a688dd82750726a2a222ea50e5d2539eb56777a3aebd27de3e0b0824c9aa23#npm:11.2.7"],\
           ["@nestjs/microservices", "virtual:ec8981ecaea40e2febae31b46ac73d9116df8c03ad650498e32a27b7067b620948a688dd82750726a2a222ea50e5d2539eb56777a3aebd27de3e0b0824c9aa23#npm:11.2.7"],\
           ["@nestjs/platform-express", "virtual:2f969931e5e11075c668053472270d63bc9b59ec93647e10e2e410e7726434d023a7e619aedca4e268a4cd2739c1bd3d86336c665a664930ce81d43bce6d484d#npm:10.4.1"],\
@@ -10706,20 +10698,20 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@typescript/vfs", [\
-      ["npm:1.6.0", {\
-        "packageLocation": "../.yarn/berry/cache/@typescript-vfs-npm-1.6.0-db712237c3-10c0.zip/node_modules/@typescript/vfs/",\
+      ["npm:1.6.6", {\
+        "packageLocation": "../.yarn/berry/cache/@typescript-vfs-npm-1.6.6-576d965d38-10c0.zip/node_modules/@typescript/vfs/",\
         "packageDependencies": [\
-          ["@typescript/vfs", "npm:1.6.0"]\
+          ["@typescript/vfs", "npm:1.6.6"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:5a209f90895c26808a08fc159a8919bf1fed1c6c338597a213ec3c8ecdde638192da726a4dfe17b8e3d44a4f2268f96543e86819d54a25fd3e3005d1f60b6944#npm:1.6.0", {\
-        "packageLocation": "./.yarn/__virtual__/@typescript-vfs-virtual-014b053b3d/2/.yarn/berry/cache/@typescript-vfs-npm-1.6.0-db712237c3-10c0.zip/node_modules/@typescript/vfs/",\
+      ["virtual:100ecf11fa8da81e20884325f2c36e09e118d0677e84dedcace51607bca31c6366885ef296fe9be1be068bbad18f6aa38e0cb8082803c5637eff653433e01ac9#npm:1.6.6", {\
+        "packageLocation": "./.yarn/__virtual__/@typescript-vfs-virtual-27a912eee3/2/.yarn/berry/cache/@typescript-vfs-npm-1.6.6-576d965d38-10c0.zip/node_modules/@typescript/vfs/",\
         "packageDependencies": [\
           ["@types/typescript", null],\
-          ["@typescript/vfs", "virtual:5a209f90895c26808a08fc159a8919bf1fed1c6c338597a213ec3c8ecdde638192da726a4dfe17b8e3d44a4f2268f96543e86819d54a25fd3e3005d1f60b6944#npm:1.6.0"],\
-          ["debug", "virtual:3d605855b6d3d7eafd6eb5da331a216b7cc7ce7f73ae41f045460c895430bc3047336a53df4f4b3df05785b1b909917bd50bab97736ed695443f6fb65c923513#npm:4.3.7"],\
-          ["typescript", "patch:typescript@npm%3A4.5.2#optional!builtin<compat/typescript>::version=4.5.2&hash=f1b8ea"]\
+          ["@typescript/vfs", "virtual:100ecf11fa8da81e20884325f2c36e09e118d0677e84dedcace51607bca31c6366885ef296fe9be1be068bbad18f6aa38e0cb8082803c5637eff653433e01ac9#npm:1.6.6"],\
+          ["debug", "virtual:eec394a682cb85f45447e9e6af6d755a9ba727cd450201007d01cb822663b4213b70c11fbad177c2d005e25a0ba05a045073e78421edb3d25d34fe4a09f3dcb9#npm:4.4.3"],\
+          ["typescript", "patch:typescript@npm%3A5.4.5#optional!builtin<compat/typescript>::version=5.4.5&hash=5adc0c"]\
         ],\
         "packagePeers": [\
           "@types/typescript",\
@@ -21889,17 +21881,17 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["typescript", [\
-      ["patch:typescript@npm%3A4.5.2#optional!builtin<compat/typescript>::version=4.5.2&hash=f1b8ea", {\
-        "packageLocation": "../.yarn/berry/cache/typescript-patch-dddac8b4a4-10c0.zip/node_modules/typescript/",\
-        "packageDependencies": [\
-          ["typescript", "patch:typescript@npm%3A4.5.2#optional!builtin<compat/typescript>::version=4.5.2&hash=f1b8ea"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
       ["patch:typescript@npm%3A5.4.2#optional!builtin<compat/typescript>::version=5.4.2&hash=5adc0c", {\
         "packageLocation": "../.yarn/berry/cache/typescript-patch-c145cea93e-10c0.zip/node_modules/typescript/",\
         "packageDependencies": [\
           ["typescript", "patch:typescript@npm%3A5.4.2#optional!builtin<compat/typescript>::version=5.4.2&hash=5adc0c"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["patch:typescript@npm%3A5.4.5#optional!builtin<compat/typescript>::version=5.4.5&hash=5adc0c", {\
+        "packageLocation": "../.yarn/berry/cache/typescript-patch-6e159bfddb-10c0.zip/node_modules/typescript/",\
+        "packageDependencies": [\
+          ["typescript", "patch:typescript@npm%3A5.4.5#optional!builtin<compat/typescript>::version=5.4.5&hash=5adc0c"]\
         ],\
         "linkType": "HARD"\
       }],\
