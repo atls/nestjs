@@ -22,19 +22,19 @@
     "postpack": "rm -rf dist"
   },
   "devDependencies": {
-    "@nestjs/common": "12.2.0",
-    "@nestjs/core": "12.2.0",
+    "@nestjs/common": "12.7.2",
+    "@nestjs/core": "12.7.2",
     "@types/node": "24.19.1",
     "class-transformer": "0.5.1",
-    "class-validator": "^0.14.0",
+    "class-validator": "0.15.1",
     "reflect-metadata": "0.2.2",
     "rxjs": "^7.8.1"
   },
   "peerDependencies": {
-    "@nestjs/common": "^12",
-    "@nestjs/core": "^12",
+    "@nestjs/common": "12.7.2",
+    "@nestjs/core": "12.7.2",
     "class-transformer": "0.5",
-    "class-validator": "^0.14",
+    "class-validator": "0.15.1",
     "reflect-metadata": "^0.1 || ^0.2",
     "rxjs": "^7"
   },

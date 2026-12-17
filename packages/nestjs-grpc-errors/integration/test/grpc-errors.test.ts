@@ -14,6 +14,7 @@ import { ErrorStatus }                 from '@atls/grpc-error-status'
 import { ClientsModule }               from '@nestjs/microservices'
 import { Transport }                   from '@nestjs/microservices'
 import { Test }                        from '@nestjs/testing'
+import { status }                      from '@grpc/grpc-js'
 import getPort                         from 'get-port'
 
 import { GrpcErrorsIntegrationModule } from '../src/index.js'
@@ -23,6 +24,9 @@ const moduleDir = dirname(fileURLToPath(import.meta.url))
 
 describe('grpc error', () => {
   type TestServiceClient = {
+    testFilter: (request: { id: string }) => {
+      toPromise: () => Promise<unknown>
+    }
     testValidation: (request: { id: string; child: { id: string } }) => {
       toPromise: () => Promise<unknown>
     }
@@ -79,16 +83,49 @@ describe('grpc error', () => {
     await service.close()
   })
 
+  it('accepts a valid nested DTO', async () => {
+    const result = await testClient
+      .testValidation({
+        id: 'root@example.com',
+        child: { id: 'child@example.com' },
+      })
+      .toPromise()
+    assert.deepEqual(result, { id: 'root@example.com' })
+  })
+
+  it('preserves the status and details for NotFoundException', async () => {
+    await assert.rejects(testClient.testFilter({ id: 'not-found' }).toPromise(), {
+      code: status.NOT_FOUND,
+      details: 'fixture not found',
+    })
+  })
+
+  it('preserves the status and details for AssertionError', async () => {
+    await assert.rejects(testClient.testFilter({ id: 'assertion' }).toPromise(), {
+      code: status.INVALID_ARGUMENT,
+      details: 'fixture assertion',
+    })
+  })
+
+  it('preserves the status and details for InternalServerErrorException', async () => {
+    await assert.rejects(testClient.testFilter({ id: 'internal' }).toPromise(), {
+      code: status.INTERNAL,
+      details: 'fixture internal error',
+    })
+  })
+
   it(`validation errors`, async () => {
     await assert.rejects(
       async () => testClient.testValidation({ id: 'test', child: { id: 'test' } }).toPromise(),
       (error) => {
-        const status = ErrorStatus.fromServiceError(
+        assert.ok(error instanceof Error && 'code' in error)
+        assert.equal(error.code, status.INVALID_ARGUMENT)
+        const errorStatus = ErrorStatus.fromServiceError(
           error as Parameters<typeof ErrorStatus.fromServiceError>[0]
         ).toObject() as {
           details?: Array<Record<string, unknown>>
         }
-        const details = status.details ?? []
+        const details = errorStatus.details ?? []
         const badRequest = details.find(
           (detail) => detail['@type'] === 'type.googleapis.com/google.rpc.BadRequest'
         ) as { fieldViolationsList?: Array<{ field?: string; description?: string }> } | undefined
