@@ -3,6 +3,8 @@ syntax = "proto3";
 package test;
 
 service TestService {
+  rpc Forward (ExecTestRequest) returns (ExecTestRequest) {}
+  rpc Echo (ExecTestRequest) returns (ExecTestRequest) {}
   rpc TestValidation (ExecTestRequest) returns (ExecTestResponse) {}
 }
 
@@ -13,6 +15,8 @@ message TestChild {
 message ExecTestRequest {
   string id = 1;
   TestChild child = 2;
+  optional string note = 3;
+  repeated string tags = 4;
 }
 
 message ExecTestResponse {

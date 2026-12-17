@@ -5,8 +5,11 @@ import { AssertionError }             from 'node:assert'
 
 import { DomainError }                from '@atls/core-errors'
 import { GuardErrors }                from '@atls/guard-clause'
+import { ConnectError }               from '@connectrpc/connect'
 import { Catch }                      from '@nestjs/common'
+import { RpcException }               from '@nestjs/microservices'
 import { BaseRpcExceptionFilter }     from '@nestjs/microservices'
+import { throwError }                 from 'rxjs'
 
 import { ValidationError }            from '@atls/nestjs-validation'
 
@@ -20,19 +23,24 @@ export class ConnectRpcExceptionsFilter extends BaseRpcExceptionFilter {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   override catch(exception: unknown, host: ArgumentsHost): Observable<any> {
     if (exception instanceof AssertionError) {
-      return super.catch(assertionExceptionFactory(exception), host)
+      return this.catch(assertionExceptionFactory(exception), host)
     }
 
     if (exception instanceof DomainError) {
-      return super.catch(domainExceptionFactory(exception), host)
+      return this.catch(domainExceptionFactory(exception), host)
     }
 
     if (exception instanceof GuardErrors) {
-      return super.catch(guardExceptionFactory(exception), host)
+      return this.catch(guardExceptionFactory(exception), host)
     }
 
     if (exception instanceof ValidationError) {
-      return super.catch(validationExceptionFactory(exception.errors), host)
+      return this.catch(validationExceptionFactory(exception.errors), host)
+    }
+
+    const error = exception instanceof RpcException ? exception.getError() : exception
+    if (error instanceof ConnectError) {
+      return throwError(() => error)
     }
 
     return super.catch(exception, host)

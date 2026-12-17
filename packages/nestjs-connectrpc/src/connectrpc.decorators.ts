@@ -1,4 +1,4 @@
-import type { ServiceType }                from '@bufbuild/protobuf'
+import type { DescService }                from '@bufbuild/protobuf'
 
 import type { ConstructorWithPrototype }   from './connectrpc.interfaces.js'
 import type { FunctionPropertyDescriptor } from './connectrpc.interfaces.js'
@@ -27,10 +27,10 @@ function isFunctionPropertyDescriptor(
 
 /**
  * ConnectRpcService decorator to register RPC services and their handlers.
- * @param {ServiceType} serviceName - The service type from protobuf.
+ * @param {DescService} serviceName - The service type from protobuf.
  * @returns {ClassDecorator} - Class decorator function.
  */
-export const ConnectRpcService = (serviceName: ServiceType): ClassDecorator =>
+export const ConnectRpcService = (serviceName: DescService): ClassDecorator =>
   (target: ConstructorWithPrototype): void => {
     // Получаем все зарегистрированные методы и объединяем их
     const unaryMethodKeys: MethodKeys = Reflect.getMetadata(METHOD_DECORATOR_KEY, target) || []

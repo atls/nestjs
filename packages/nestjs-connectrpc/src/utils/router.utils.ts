@@ -1,17 +1,36 @@
-import type { ServiceType }         from '@bufbuild/protobuf'
-import type { ConnectRouter }       from '@connectrpc/connect'
-import type { ServiceImpl }         from '@connectrpc/connect'
-import type { MessageHandler }      from '@nestjs/microservices'
-import type { Observable }          from 'rxjs'
+import type { DescService }               from '@bufbuild/protobuf'
+import type { DescMethodBiDiStreaming }   from '@bufbuild/protobuf'
+import type { DescMethodClientStreaming } from '@bufbuild/protobuf'
+import type { DescMethodServerStreaming } from '@bufbuild/protobuf'
+import type { DescMethodUnary }           from '@bufbuild/protobuf'
+import type { MessageInitShape }          from '@bufbuild/protobuf'
+import type { DescMessage }               from '@bufbuild/protobuf'
+import type { ConnectRouter }             from '@connectrpc/connect'
+import type { ServiceImpl }               from '@connectrpc/connect'
+import type { HandlerContext }            from '@connectrpc/connect'
+import type { MessageHandler }            from '@nestjs/microservices'
+import type { Observable }                from 'rxjs'
 
-import type { ConnectRpcPattern }   from '../connectrpc.interfaces.js'
-import type { CustomMetadataStore } from '../custom-metadata.storage.js'
+import type { ConnectRpcPattern }         from '../connectrpc.interfaces.js'
+import type { CustomMetadataStore }       from '../custom-metadata.storage.js'
 
-import { lastValueFrom }            from 'rxjs'
+import { lastValueFrom }                  from 'rxjs'
 
-import { MethodType }               from '../connectrpc.interfaces.js'
-import { toAsyncGenerator }         from './async.utils.js'
-import { transformToObservable }    from './async.utils.js'
+import { MethodType }                     from '../connectrpc.interfaces.js'
+import { toAsyncGenerator }               from './async.utils.js'
+import { transformToObservable }          from './async.utils.js'
+
+type RuntimeService = Omit<DescService, 'method'> & {
+  method: Record<
+    string,
+    | DescMethodBiDiStreaming
+    | DescMethodClientStreaming
+    | DescMethodServerStreaming
+    | DescMethodUnary
+  >
+}
+
+type Reply = MessageInitShape<DescMessage>
 
 /**
  * Creates a JSON string pattern for a given service, method, and streaming type.
@@ -26,13 +45,13 @@ export const createPattern = (service: string, methodName: string, streaming: Me
 /**
  * Registers services and their handlers to the provided ConnectRouter instance.
  * @param {ConnectRouter} router - The ConnectRouter instance to configure.
- * @param {Record<string, Partial<ServiceImpl<ServiceType>>>} serviceHandlersMap -
+ * @param {Record<string, Partial<ServiceImpl<RuntimeService>>>} serviceHandlersMap -
  *        A map of services and their respective handler implementations.
  * @param {CustomMetadataStore} customMetadataStore - The metadata store containing service configurations.
  */
 export const addServicesToRouter = (
   router: ConnectRouter,
-  serviceHandlersMap: Record<string, Partial<ServiceImpl<ServiceType>>>,
+  serviceHandlersMap: Record<string, Partial<ServiceImpl<RuntimeService>>>,
   customMetadataStore: CustomMetadataStore
 ): void => {
   for (const serviceName of Object.keys(serviceHandlersMap)) {
@@ -47,13 +66,13 @@ export const addServicesToRouter = (
  * Generates a map of service handlers with support for synchronous and asynchronous streaming.
  * @param {Map<string, MessageHandler>} handlers - The map of message patterns to their respective handlers.
  * @param {CustomMetadataStore} customMetadataStore - The metadata store with service configurations.
- * @returns {Record<string, Partial<ServiceImpl<ServiceType>>>} - A map of service names to their handlers.
+ * @returns {Record<string, Partial<ServiceImpl<RuntimeService>>>} - A map of service names to their handlers.
  */
 export const createServiceHandlersMap = (
   handlers: Map<string, MessageHandler>,
   customMetadataStore: CustomMetadataStore
-): Record<string, Partial<ServiceImpl<ServiceType>>> => {
-  const serviceHandlersMap: Record<string, Partial<ServiceImpl<ServiceType>>> = {}
+): Record<string, Partial<ServiceImpl<RuntimeService>>> => {
+  const serviceHandlersMap: Record<string, Partial<ServiceImpl<RuntimeService>>> = {}
 
   handlers.forEach((handlerMetadata, pattern) => {
     const parsedPattern = JSON.parse(pattern) as ConnectRpcPattern
@@ -61,28 +80,27 @@ export const createServiceHandlersMap = (
     const serviceMetadata = customMetadataStore.get(service)
 
     if (!serviceMetadata) return
-    if (!(rpc in serviceMetadata.methods)) return
+    if (!Object.hasOwn(serviceMetadata.method, rpc)) return
     serviceHandlersMap[service] ??= {}
 
     switch (streaming) {
       case MethodType.NO_STREAMING:
         serviceHandlersMap[service][rpc] = async (
           request: unknown,
-          context: unknown
-        ): Promise<unknown> => {
+          context: HandlerContext
+        ): Promise<Reply> => {
           const resultOrDeferred = await handlerMetadata(request, context)
-          // eslint-disable-next-line @typescript-eslint/no-unsafe-return
-          return lastValueFrom(transformToObservable(resultOrDeferred))
+          return lastValueFrom(transformToObservable(resultOrDeferred as Reply))
         }
         break
 
       case MethodType.RX_STREAMING:
         serviceHandlersMap[service][rpc] = async function* handleStream(
           request: unknown,
-          context: unknown
-        ): AsyncGenerator {
+          context: HandlerContext
+        ): AsyncGenerator<Reply> {
           const streamOrValue = await handlerMetadata(request, context)
-          yield* toAsyncGenerator(streamOrValue as AsyncGenerator | Observable<unknown>)
+          yield* toAsyncGenerator(streamOrValue as AsyncGenerator<Reply> | Observable<Reply>)
         }
         break
 

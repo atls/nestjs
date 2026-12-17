@@ -1,12 +1,10 @@
 version: v2
-
+clean: true
+inputs:
+  - directory: integration/proto
 plugins:
   - local: protoc-gen-es
-    opt: target=ts
     out: integration/gen
-  - local: protoc-gen-connect-es
-    opt: target=ts
-    out: integration/gen
-  - local: protoc-gen-interfaces
-    opt: target=ts
-    out: integration/gen/interfaces
+    opt:
+      - target=ts
+      - import_extension=js
