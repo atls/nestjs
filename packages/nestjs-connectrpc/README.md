@@ -1,8 +1,8 @@
 # NestJS ConnectRPC
 
 Use a Protobuf-ES 2 service descriptor with the NestJS transport. Register a
-controller with `ConnectRpcService` and mark unary handlers with
-`ConnectRpcMethod`. Use Nest's `@Payload()` and `@Ctx()` when a handler takes
+controller with ConnectRpcService and mark unary handlers with
+ConnectRpcMethod. Use Nest's @Payload() and @Ctx() when a handler takes
 both a request and the Connect handler context.
 
 ```ts
@@ -30,16 +30,16 @@ export class EchoController {
 }
 ```
 
-For native gRPC, select `ServerProtocol.HTTP2` with TLS, or
-`ServerProtocol.HTTP2_INSECURE` for cleartext HTTP/2. Node clients can use
-`createClient(EchoService, createGrpcTransport({ baseUrl }))`; unary methods
-return promises.
+For native gRPC, select ServerProtocol.HTTP2 with TLS or
+ServerProtocol.HTTP2_INSECURE for cleartext HTTP/2. In Node, build the gRPC
+transport with createGrpcTransport and pass it with the service descriptor to
+createClient. Unary methods return promises.
 
 ## Migrating from ConnectRPC 1
 
 - Use NestJS 12, ConnectRPC 2 and Protobuf-ES 2
-- Regenerate code with `protoc-gen-es`; remove `protoc-gen-connect-es` and import
-  service descriptors from the generated `*_pb.js` files
-- Use schema-backed Protobuf messages and their generated types in controllers;
-  use `create(MessageSchema, initializer)` when a message instance is needed
-- For ESM consumers, set `import_extension=js` in the Buf v2 generation template
+- Regenerate code with protoc-gen-es, remove protoc-gen-connect-es and import
+  service descriptors from the generated files ending in _pb.js
+- Use schema-backed Protobuf messages and their generated types in controllers.
+  To create a message instance, pass the schema and initializer to create
+- For ESM consumers, set import_extension=js in the Buf v2 generation template
