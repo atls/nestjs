@@ -1,9 +1,7 @@
 name: Publish to registry
 
 on:
-  pull_request:
-    types:
-      - closed
+  push:
     branches:
       - master
     paths-ignore:
@@ -11,10 +9,10 @@ on:
 
 jobs:
   publish:
-    if: github.event.pull_request.merged == true
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
     uses: atls/shared/.github/workflows/publish.yaml@master
-    permissions: write-all
+    permissions:
+      contents: read
+      id-token: write
     with:
-      clientId: ${{ vars.ATLANTIS_SUPER_BOT_CLIENT_ID }}
-    secrets:
-      appPrivateKey: ${{ secrets.ATLANTIS_SUPER_BOT_PRIVATE_KEY }}
+      jetfire: true
